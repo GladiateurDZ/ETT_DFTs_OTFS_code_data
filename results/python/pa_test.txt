@@ -1,0 +1,8 @@
+400 frames, uncoded LMMSE, Es/N0 30 dB, Rapp p=2, EVA 500 km/h (119s)
+  DFT-s RC .22         noPA 6.6e-04 | IBO@1e-2 1.57 | IBO@3e-3 2.89 | ACLR after PA: IBO2  -27.8  IBO4  -32.4
+  DFT-s BTRC .22       noPA 6.6e-04 | IBO@1e-2 1.62 | IBO@3e-3 2.92 | ACLR after PA: IBO2  -28.1  IBO4  -32.8
+  DFT-s farcsech .22   noPA 6.6e-04 | IBO@1e-2 1.64 | IBO@3e-3 2.93 | ACLR after PA: IBO2  -28.1  IBO4  -32.6
+  DFT-s NEW-50 .22     noPA 6.6e-04 | IBO@1e-2 1.61 | IBO@3e-3 2.91 | ACLR after PA: IBO2  -28.1  IBO4  -32.7
+  DFT-s RC .5          noPA 6.6e-04 | IBO@1e-2 1.74 | IBO@3e-3 3.02 | ACLR after PA: IBO2  -30.8  IBO4  -35.8
+  DFT-s NEW-55 .5      noPA 6.6e-04 | IBO@1e-2 1.82 | IBO@3e-3 3.10 | ACLR after PA: IBO2  -30.8  IBO4  -35.9
+  OTFS RC .22          noPA 5.4e-05 | IBO@1e-2 3.96 | IBO@3e-3 5.11 | ACLR after PA: IBO2  -25.3  IBO4  -28.8

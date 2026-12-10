@@ -1,0 +1,9 @@
+alpha=0.22, IBO=2.0 dB, Rapp p=2.0: SDR (dB) at symbol samples, DFT-s-OTFS, test set 600 frames
+  RC         SDR  22.95  ACLR(pulse)  -58.5  PF 6.29
+  mSRC       SDR  22.96  ACLR(pulse)  -63.8  PF 6.39
+  BTRC       SDR  22.83  ACLR(pulse)  -48.7  PF 5.68
+  farcsech   SDR  22.80  ACLR(pulse)  -44.4  PF 5.44
+  sinc       SDR  23.03  ACLR(pulse)  -38.8  PF 8.27
+  PA-OPT (ACLR<=-45) SDR  23.15  ACLR(pulse)  -45.0  PF 8.62  v=[0.058, 0.087, -0.153, -0.947]
+  PA-OPT (ACLR<=-55) SDR  23.03  ACLR(pulse)  -55.0  PF 7.25  v=[0.088, 0.006, 0.215, -0.249]
+  PA-OPT (ACLR<=-65) SDR  22.98  ACLR(pulse)  -65.0  PF 6.70  v=[0.078, -0.021, 0.09, 0.029]

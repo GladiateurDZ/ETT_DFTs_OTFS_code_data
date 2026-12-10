@@ -1,0 +1,8 @@
+300 frames, uncoded LMMSE (knows the Tx ISI), Es/N0 30 dB, Rapp p=2 (106s)
+  DFT-s RC .22 (Nyquist)   taps [1.0] PAPR(1e-2)  8.35 noPA 6.3e-04 | IBO@1e-2 1.64 | IBO@3e-3 2.93 | ACLR(a=.22 band) noPA  -58.6 IBO2  -27.8 IBO4  -32.4
+  DFT-s PR beta=-0.3       taps [-0.15, 1.0, -0.15] PAPR(1e-2)  8.93 noPA 7.6e-04 | IBO@1e-2 2.16 | IBO@3e-3 3.49 | ACLR(a=.22 band) noPA  -57.0 IBO2  -26.3 IBO4  -30.7
+  DFT-s PR beta=+0.3       taps [0.15, 1.0, 0.15] PAPR(1e-2)  7.45 noPA 8.6e-04 | IBO@1e-2 2.35 | IBO@3e-3 3.62 | ACLR(a=.22 band) noPA  -60.9 IBO2  -30.2 IBO4  -34.9
+  DFT-s PR beta=-0.6       taps [-0.3, 1.0, -0.3] PAPR(1e-2)  9.10 noPA 1.7e-03 | IBO@1e-2 3.37 | IBO@3e-3 5.34 | ACLR(a=.22 band) noPA  -56.0 IBO2  -25.5 IBO4  -29.7
+  DFT-s Gaussian BT0.5     taps [1.0] PAPR(1e-2)  6.61 noPA 1.6e-03 | IBO@1e-2 5.10 | IBO@3e-3 7.65 | ACLR(a=.22 band) noPA  -10.5 IBO2  -11.9 IBO4  -11.4
+  DFT-s Gaussian BT0.3     taps [0.077, 1.0, 0.077] PAPR(1e-2)  5.62 noPA 7.2e-04 | IBO@1e-2 2.53 | IBO@3e-3 3.79 | ACLR(a=.22 band) noPA  -20.7 IBO2  -20.6 IBO4  -20.8
+  OTFS RC .22              taps [1.0] PAPR(1e-2) 11.24 noPA 3.6e-05 | IBO@1e-2 3.98 | IBO@3e-3 5.13 | ACLR(a=.22 band) noPA  -58.6 IBO2  -25.4 IBO4  -28.8

@@ -1,0 +1,63 @@
+
+== s1_noPA (P4v4_EVA_step1_a0.22_p2_20261204_211708_s1_noPA_SNR.mat), 4000 frames, 1792 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          17.58 [17.20, 18.01]   bracket: x=17.5: err=7522, failed frames=67, BER=1.05e-03 | x=18.0: err=5473, failed frames=47, BER=7.64e-04
+  Q=4           17.52 [17.20, 17.88]   bracket: x=17.5: err=7287, failed frames=66, BER=1.02e-03 | x=18.0: err=4947, failed frames=49, BER=6.90e-04
+  DFT-s         16.91 [16.55, 17.29]   bracket: x=16.5: err=9950, failed frames=87, BER=1.39e-03 | x=17.0: err=6663, failed frames=63, BER=9.30e-04
+  FDSS b=0.15   17.06 [16.71, 17.45]   bracket: x=17.0: err=7471, failed frames=67, BER=1.04e-03 | x=17.5: err=5146, failed frames=47, BER=7.18e-04
+  FDSS b=0.3    17.53 [17.19, 17.90]   bracket: x=17.5: err=7304, failed frames=69, BER=1.02e-03 | x=18.0: err=5022, failed frames=48, BER=7.01e-04
+  FDSS b=0.45   18.37 [18.01, 18.73]   bracket: x=18.0: err=9623, failed frames=90, BER=1.34e-03 | x=18.5: err=6444, failed frames=64, BER=8.99e-04
+  paired differences: {"OTFS-DFTs": [0.6668861045320291, [0.4754121645114924, 0.8780015698398607]], "Q=4-DFTs": [0.6123485916208757, [0.43753619694212686, 0.7728559919347638]], "FDSS b=0.15-DFTs": [0.14662001918841838, [0.10353006579308408, 0.20006912116921968]], "FDSS b=0.3-DFTs": [0.6161804950464678, [0.5265641566824284, 0.7186547625253978]], "FDSS b=0.45-DFTs": [1.4583302860028695, [1.324342137597874, 1.585121128456234]]}
+
+== s1_p10_ibo3 (P4v4_EVA_step1_a0.22_p10_20261204_213934_s1_p10_ibo3_SNR.mat), 4000 frames, 1792 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          19.56 [19.23, 19.94]   bracket: x=19.5: err=7479, failed frames=79, BER=1.04e-03 | x=20.0: err=5270, failed frames=57, BER=7.35e-04
+  Q=4           19.13 [18.79, 19.49]   bracket: x=19.0: err=7908, failed frames=81, BER=1.10e-03 | x=19.5: err=5460, failed frames=64, BER=7.62e-04
+  DFT-s         17.24 [16.90, 17.58]   bracket: x=17.0: err=8713, failed frames=83, BER=1.22e-03 | x=17.5: err=5837, failed frames=55, BER=8.14e-04
+  paired differences: {"OTFS-DFTs": [2.3170410539564017, [2.1257178416649958, 2.52255389447082]], "Q=4-DFTs": [1.8889932341868239, [1.7024147997493073, 2.0752548928028998]]}
+
+== s1_p10_ibo1 (P4v4_EVA_step1_a0.22_p10_20261204_215206_s1_p10_ibo1_SNR.mat), 4000 frames, 1792 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          23.43 [23.00, 23.76]   bracket: x=23.0: err=9113, failed frames=207, BER=1.27e-03 | x=23.5: err=6882, failed frames=209, BER=9.60e-04
+  Q=4           22.58 [22.21, 23.00]   bracket: x=22.5: err=7485, failed frames=183, BER=1.04e-03 | x=23.0: err=5632, failed frames=188, BER=7.86e-04
+  DFT-s         18.66 [18.29, 19.04]   bracket: x=18.5: err=8085, failed frames=89, BER=1.13e-03 | x=19.0: err=5536, failed frames=55, BER=7.72e-04
+  paired differences: {"OTFS-DFTs": [4.7685682166421195, [4.508631895966285, 4.982896290513455]], "Q=4-DFTs": [3.9171428800577957, [3.6935539123071925, 4.1449497825801105]]}
+
+== s1_p2_ibo3 (P4v4_EVA_step1_a0.22_p2_20261204_221032_s1_p2_ibo3_SNR.mat), 4000 frames, 1792 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          20.87 [20.48, 21.21]   bracket: x=20.5: err=9130, failed frames=96, BER=1.27e-03 | x=21.0: err=6565, failed frames=72, BER=9.16e-04
+  DFT-s         18.35 [17.99, 18.74]   bracket: x=18.0: err=9443, failed frames=89, BER=1.32e-03 | x=18.5: err=6347, failed frames=60, BER=8.85e-04
+  FDSS b=0.3    18.98 [18.62, 19.39]   bracket: x=18.5: err=10346, failed frames=105, BER=1.44e-03 | x=19.0: err=7082, failed frames=66, BER=9.88e-04
+  paired differences: {"OTFS-DFTs": [2.51987406400033, [2.304539151870805, 2.7037958322763056]], "FDSS b=0.3-DFTs": [0.6371700822774642, [0.5306911013142919, 0.7625689266679203]]}
+
+== s1_ibo (P4v4_EVA_step1_a0.22_p2_20261204_222238_s1_p2_snr18_IBO.mat), 4000 frames, 1792 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS           6.44 [5.80, 7.35]   bracket: x=6.0: err=8502, failed frames=100, BER=1.19e-03 | x=6.5: err=6997, failed frames=90, BER=9.76e-04
+  DFT-s          3.02 [2.65, 3.47]   bracket: x=3.0: err=7261, failed frames=85, BER=1.01e-03 | x=3.5: err=5471, failed frames=69, BER=7.63e-04
+  FDSS b=0.15    3.23 [2.83, 3.71]   bracket: x=3.0: err=8213, failed frames=95, BER=1.15e-03 | x=3.5: err=6093, failed frames=68, BER=8.50e-04
+  FDSS b=0.3     4.27 [3.67, 5.12]   bracket: x=4.0: err=7933, failed frames=88, BER=1.11e-03 | x=4.5: err=6580, failed frames=72, BER=9.18e-04
+  FDSS b=0.45     nan [6.51, 9.85]
+  paired differences: {"OTFS-DFTs": [3.415261140592057, [3.0276068604189024, 3.927536380634326]], "FDSS b=0.15-DFTs": [0.2051288958902493, [0.10612183191049206, 0.29864335211722415]], "FDSS b=0.3-DFTs": [1.2483694261812897, [0.9458257203877446, 1.7030065386996962]], "FDSS b=0.45-DFTs": [NaN, [3.8059084741911304, 6.907754093882608]]}
+
+== s4_noPA (P4v4_EVA_step4_a0.22_p2_20261204_225108_s4_noPA_SNR.mat), 4000 frames, 448 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          16.24 [15.90, 16.62]   bracket: x=16.0: err=2153, failed frames=79, BER=1.20e-03 | x=16.5: err=1466, failed frames=51, BER=8.18e-04
+  DFT-s         16.22 [15.88, 16.59]   bracket: x=16.0: err=2147, failed frames=80, BER=1.20e-03 | x=16.5: err=1422, failed frames=53, BER=7.94e-04
+  FDSS b=0.15   16.48 [16.13, 16.89]   bracket: x=16.0: err=2672, failed frames=93, BER=1.49e-03 | x=16.5: err=1764, failed frames=59, BER=9.84e-04
+  FDSS b=0.3    17.18 [16.84, 17.54]   bracket: x=17.0: err=2069, failed frames=73, BER=1.15e-03 | x=17.5: err=1373, failed frames=47, BER=7.66e-04
+  FDSS b=0.45   18.35 [18.04, 18.69]   bracket: x=18.0: err=2478, failed frames=91, BER=1.38e-03 | x=18.5: err=1559, failed frames=58, BER=8.70e-04
+  paired differences: {"OTFS-DFTs": [0.019429516808518343, [-0.18834309325044057, 0.2172894822453227]], "FDSS b=0.15-DFTs": [0.261697324971216, [0.15359990511203314, 0.37402577027987605]], "FDSS b=0.3-DFTs": [0.9559156253529437, [0.7741853632563341, 1.1258767995880943]], "FDSS b=0.45-DFTs": [2.1303735949674625, [1.8869688833936562, 2.3331768466841467]]}
+
+== s4_p2_ibo3 (P4v4_EVA_step4_a0.22_p2_20261204_230404_s4_p2_ibo3_SNR.mat), 4000 frames, 448 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS          18.87 [18.56, 19.24]   bracket: x=18.5: err=2405, failed frames=106, BER=1.34e-03 | x=19.0: err=1618, failed frames=70, BER=9.03e-04
+  DFT-s         17.63 [17.30, 17.95]   bracket: x=17.5: err=1998, failed frames=78, BER=1.11e-03 | x=18.0: err=1313, failed frames=56, BER=7.33e-04
+  FDSS b=0.3    18.43 [18.05, 18.73]   bracket: x=18.0: err=2436, failed frames=94, BER=1.36e-03 | x=18.5: err=1707, failed frames=66, BER=9.53e-04
+  paired differences: {"OTFS-DFTs": [1.2415575806864325, [1.0149788391389019, 1.4786595387644008]], "FDSS b=0.3-DFTs": [0.8020831063137202, [0.618193319294938, 0.9637397208190295]]}
+
+== s4_ibo (P4v4_EVA_step4_a0.22_p2_20261204_231257_s4_p2_snr18_IBO.mat), 4000 frames, 448 info bits/frame; required x for coded BER 1e-3 [95% bootstrap CI]
+  OTFS           3.96 [3.60, 4.37]   bracket: x=3.5: err=2469, failed frames=103, BER=1.38e-03 | x=4.0: err=1743, failed frames=77, BER=9.73e-04
+  DFT-s          2.44 [2.09, 2.81]   bracket: x=2.0: err=2456, failed frames=101, BER=1.37e-03 | x=2.5: err=1711, failed frames=74, BER=9.55e-04
+  FDSS b=0.15    2.75 [2.37, 3.23]   bracket: x=2.5: err=2089, failed frames=87, BER=1.17e-03 | x=3.0: err=1543, failed frames=60, BER=8.61e-04
+  FDSS b=0.3     3.85 [3.24, 4.70]   bracket: x=3.5: err=2079, failed frames=78, BER=1.16e-03 | x=4.0: err=1684, failed frames=68, BER=9.40e-04
+  FDSS b=0.45     nan [8.19, 9.06]
+  paired differences: {"OTFS-DFTs": [1.524172712574408, [1.3046927848598213, 1.7761539649646132]], "FDSS b=0.15-DFTs": [0.3170773573786363, [0.16738968087450112, 0.504584259522129]], "FDSS b=0.3-DFTs": [1.4164846447593065, [1.0199550823861117, 1.9497157605030535]], "FDSS b=0.45-DFTs": [NaN, [6.06812975895339, 6.976926697857511]]}
+
+== ACLR-limited IBO step 1: OTFS: 7.33/nan, DFT-s: 5.52/7.16, FDSS b=0.15: 5.10/6.79, FDSS b=0.3: 4.58/6.33, FDSS b=0.45: 3.92/5.77  (mask -35/-40)
+   operating IBO: {"-30": {"OTFS": 6.438032037706957, "DFT-s": 3.5681259413516657, "FDSS b=0.15": 3.2278997930051494, "FDSS b=0.3": 4.27114032329619, "FDSS b=0.45": Infinity}, "-35": {"OTFS": 7.3321194699218, "DFT-s": 5.51523880790147, "FDSS b=0.15": 5.1009701427453225, "FDSS b=0.3": 4.5751133952499226, "FDSS b=0.45": Infinity}, "-40": {"OTFS": Infinity, "DFT-s": 7.162344949584151, "FDSS b=0.15": 6.793175843958663, "FDSS b=0.3": 6.333946882454647, "FDSS b=0.45": Infinity}}
+
+== ACLR-limited IBO step 4: OTFS: 6.94/8.68, DFT-s: 5.50/7.15, FDSS b=0.15: 5.09/6.78, FDSS b=0.3: 4.56/6.32, FDSS b=0.45: 3.90/5.76  (mask -35/-40)
+   operating IBO: {"-30": {"OTFS": 4.863282754968317, "DFT-s": 3.555088967239102, "FDSS b=0.15": 3.057868412338327, "FDSS b=0.3": 3.852501313904077, "FDSS b=0.45": Infinity}, "-35": {"OTFS": 6.942648664546176, "DFT-s": 5.502736988710151, "FDSS b=0.15": 5.088590551729927, "FDSS b=0.3": 4.562177831327489, "FDSS b=0.45": Infinity}, "-40": {"OTFS": 8.675256371803357, "DFT-s": 7.149202285569384, "FDSS b=0.15": 6.780828444433575, "FDSS b=0.3": 6.321638060483528, "FDSS b=0.45": Infinity}}

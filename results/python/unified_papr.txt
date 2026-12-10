@@ -1,0 +1,33 @@
+ZP-OTFS M=64 N=16 (8 empty ZP rows), 16-QAM, L=4, alpha=0.22, 100000 frames per configuration (337s)
+PAPR at CCDF 1e-3 [95% CI] | at 1e-2
+  sinc/Dirichlet (a=0)|OTFS           11.85 [11.80,11.92] |  11.18
+  sinc/Dirichlet (a=0)|DFT-s           9.34 [9.31,9.40] |   8.90
+  RC|OTFS                             11.81 [11.78,11.87] |  11.18
+  RC|DFT-s                             8.58 [8.54,8.61] |   8.23
+  mSRC|OTFS                           11.81 [11.77,11.86] |  11.18
+  mSRC|DFT-s                           8.63 [8.59,8.66] |   8.27
+  DJ2|OTFS                            11.94 [11.90,12.00] |  11.27
+  DJ2|DFT-s                            7.84 [7.81,7.86] |   7.51
+  BTRC/fexp|OTFS                      11.84 [11.81,11.88] |  11.20
+  BTRC/fexp|DFT-s                      8.08 [8.06,8.10] |   7.80
+  fsech|OTFS                          11.82 [11.78,11.86] |  11.18
+  fsech|DFT-s                          8.46 [8.44,8.50] |   8.13
+  farcsech|OTFS                       11.84 [11.82,11.88] |  11.20
+  farcsech|DFT-s                       7.94 [7.93,7.98] |   7.70
+  linear roll-off|OTFS                11.82 [11.79,11.87] |  11.19
+  linear roll-off|DFT-s                8.20 [8.18,8.22] |   7.90
+  MRC (Lam)|OTFS                      11.92 [11.87,11.96] |  11.25
+  MRC (Lam)|DFT-s                      7.67 [7.65,7.68] |   7.40
+  Gaussian BT=0.3|OTFS                12.45 [12.42,12.50] |  11.78
+  Gaussian BT=0.3|DFT-s                5.72 [5.72,5.73] |   5.64
+  rectangular (ZOH)|OTFS              11.36 [11.30,11.41] |  10.66
+  rectangular (ZOH)|DFT-s              3.40 [3.39,3.40] |   3.33
+  mSRC|Q4                             10.77 [10.73,10.85] |  10.17
+  DJ2|Q4                              10.33 [10.29,10.37] |   9.84
+  RC|Q4                               10.75 [10.71,10.83] |  10.15
+  v3 full|OTFS                        11.81 [11.78,11.87] |  11.18
+  v3 full|DFT-s                        8.58 [8.54,8.61] |   8.23
+  v3 full|DFT-s+FDSS                   7.57 [7.56,7.59] |   7.36
+  v3 1/4|OTFS                         10.45 [10.39,10.51] |   9.78
+  v3 1/4|DFT-s                         8.42 [8.39,8.45] |   7.95
+  v3 1/4|DFT-s+FDSS                    7.60 [7.58,7.62] |   7.28

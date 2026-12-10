@@ -1,0 +1,16 @@
+alpha=0.22: DFT-s-OTFS (Q=1) PAPR at CCDF 1e-3 and 1e-2, 5000 frames (same frames for all pulses)
+  RC               PF  6.29 dB  ACLR  -58.5  PAPR(1e-2)  7.68  PAPR(1e-3)  7.95
+  mSRC             PF  6.39 dB  ACLR  -63.8  PAPR(1e-2)  7.73  PAPR(1e-3)  8.01
+  BTRC             PF  5.68 dB  ACLR  -48.7  PAPR(1e-2)  7.24  PAPR(1e-3)  7.54
+  farcsech         PF  5.44 dB  ACLR  -44.4  PAPR(1e-2)  7.13  PAPR(1e-3)  7.41
+  NEW (ACLR<=-50)  PF  5.58 dB  ACLR  -50.0  PAPR(1e-2)  7.30  PAPR(1e-3)  7.60
+  NEW (ACLR<=-60)  PF  6.06 dB  ACLR  -60.0  PAPR(1e-2)  7.59  PAPR(1e-3)  7.85
+  NEW (ACLR<=-65)  PF  6.25 dB  ACLR  -65.0  PAPR(1e-2)  7.67  PAPR(1e-3)  7.93
+alpha=0.5: DFT-s-OTFS (Q=1) PAPR at CCDF 1e-3 and 1e-2, 5000 frames (same frames for all pulses)
+  RC               PF  4.08 dB  ACLR  -73.0  PAPR(1e-2)  6.41  PAPR(1e-3)  6.52
+  mSRC             PF  4.17 dB  ACLR  -76.1  PAPR(1e-2)  6.51  PAPR(1e-3)  6.65
+  BTRC             PF  3.56 dB  ACLR  -54.9  PAPR(1e-2)  5.48  PAPR(1e-3)  5.66
+  farcsech         PF  3.14 dB  ACLR  -46.3  PAPR(1e-2)  5.23  PAPR(1e-3)  5.38
+  NEW (ACLR<=-50)  PF  3.34 dB  ACLR  -50.0  PAPR(1e-2)  5.41  PAPR(1e-3)  5.59
+  NEW (ACLR<=-60)  PF  3.53 dB  ACLR  -60.0  PAPR(1e-2)  6.00  PAPR(1e-3)  6.09
+  NEW (ACLR<=-65)  PF  3.59 dB  ACLR  -65.0  PAPR(1e-2)  6.05  PAPR(1e-3)  6.15

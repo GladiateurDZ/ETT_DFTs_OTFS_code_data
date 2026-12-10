@@ -1,0 +1,8 @@
+M=64, N=16, 4-QAM, L=4, 5000 frames: PAPR (dB) at CCDF 1e-2 / 1e-3
+  RPS (rect, per-slot OFDM)     10.62 /  11.50
+  CDPS (circulant Dirichlet)    10.63 /  11.42
+  RC 0.22 (Nyquist pulse)       10.47 /  11.19
+M=512, N=128, 4-QAM, L=4, 1500 frames: PAPR (dB) at CCDF 1e-2 / 1e-3
+  RPS (rect, per-slot OFDM)     12.32 /  13.06
+  CDPS (circulant Dirichlet)    12.32 /  13.05
+  RC 0.22 (Nyquist pulse)       12.31 /  13.01

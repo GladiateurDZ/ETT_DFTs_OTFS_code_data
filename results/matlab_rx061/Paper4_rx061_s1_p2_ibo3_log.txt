@@ -1,0 +1,119 @@
+=== Paper-4 v3 (snr) P4v4_EVA_step1_a0.22_p2_20261214_150956_audit_rx061_p2_ibo3 ===
+snr sweep: 40/4000 frames, 7 s
+snr sweep: 80/4000 frames, 14 s
+snr sweep: 120/4000 frames, 20 s
+snr sweep: 160/4000 frames, 27 s
+snr sweep: 200/4000 frames, 34 s
+snr sweep: 240/4000 frames, 41 s
+snr sweep: 280/4000 frames, 47 s
+snr sweep: 320/4000 frames, 54 s
+snr sweep: 360/4000 frames, 61 s
+snr sweep: 400/4000 frames, 68 s
+snr sweep: 440/4000 frames, 75 s
+snr sweep: 480/4000 frames, 81 s
+snr sweep: 520/4000 frames, 88 s
+snr sweep: 560/4000 frames, 96 s
+snr sweep: 600/4000 frames, 104 s
+snr sweep: 640/4000 frames, 111 s
+snr sweep: 680/4000 frames, 119 s
+snr sweep: 720/4000 frames, 128 s
+snr sweep: 760/4000 frames, 137 s
+snr sweep: 800/4000 frames, 145 s
+snr sweep: 840/4000 frames, 154 s
+snr sweep: 880/4000 frames, 162 s
+snr sweep: 920/4000 frames, 170 s
+snr sweep: 960/4000 frames, 177 s
+snr sweep: 1000/4000 frames, 185 s
+snr sweep: 1040/4000 frames, 193 s
+snr sweep: 1080/4000 frames, 201 s
+snr sweep: 1120/4000 frames, 208 s
+snr sweep: 1160/4000 frames, 215 s
+snr sweep: 1200/4000 frames, 222 s
+snr sweep: 1240/4000 frames, 229 s
+snr sweep: 1280/4000 frames, 237 s
+snr sweep: 1320/4000 frames, 244 s
+snr sweep: 1360/4000 frames, 251 s
+snr sweep: 1400/4000 frames, 258 s
+snr sweep: 1440/4000 frames, 265 s
+snr sweep: 1480/4000 frames, 273 s
+snr sweep: 1520/4000 frames, 280 s
+snr sweep: 1560/4000 frames, 286 s
+snr sweep: 1600/4000 frames, 293 s
+snr sweep: 1640/4000 frames, 299 s
+snr sweep: 1680/4000 frames, 305 s
+snr sweep: 1720/4000 frames, 312 s
+snr sweep: 1760/4000 frames, 319 s
+snr sweep: 1800/4000 frames, 326 s
+snr sweep: 1840/4000 frames, 333 s
+snr sweep: 1880/4000 frames, 340 s
+snr sweep: 1920/4000 frames, 348 s
+snr sweep: 1960/4000 frames, 355 s
+snr sweep: 2000/4000 frames, 363 s
+snr sweep: 2040/4000 frames, 371 s
+snr sweep: 2080/4000 frames, 379 s
+snr sweep: 2120/4000 frames, 388 s
+snr sweep: 2160/4000 frames, 397 s
+snr sweep: 2200/4000 frames, 405 s
+snr sweep: 2240/4000 frames, 415 s
+snr sweep: 2280/4000 frames, 423 s
+snr sweep: 2320/4000 frames, 432 s
+snr sweep: 2360/4000 frames, 440 s
+snr sweep: 2400/4000 frames, 448 s
+snr sweep: 2440/4000 frames, 456 s
+snr sweep: 2480/4000 frames, 464 s
+snr sweep: 2520/4000 frames, 472 s
+snr sweep: 2560/4000 frames, 480 s
+snr sweep: 2600/4000 frames, 488 s
+snr sweep: 2640/4000 frames, 495 s
+snr sweep: 2680/4000 frames, 503 s
+snr sweep: 2720/4000 frames, 510 s
+snr sweep: 2760/4000 frames, 517 s
+snr sweep: 2800/4000 frames, 524 s
+snr sweep: 2840/4000 frames, 531 s
+snr sweep: 2880/4000 frames, 538 s
+snr sweep: 2920/4000 frames, 545 s
+snr sweep: 2960/4000 frames, 552 s
+snr sweep: 3000/4000 frames, 560 s
+snr sweep: 3040/4000 frames, 566 s
+snr sweep: 3080/4000 frames, 573 s
+snr sweep: 3120/4000 frames, 580 s
+snr sweep: 3160/4000 frames, 586 s
+snr sweep: 3200/4000 frames, 593 s
+snr sweep: 3240/4000 frames, 600 s
+snr sweep: 3280/4000 frames, 607 s
+snr sweep: 3320/4000 frames, 615 s
+snr sweep: 3360/4000 frames, 622 s
+snr sweep: 3400/4000 frames, 630 s
+snr sweep: 3440/4000 frames, 638 s
+snr sweep: 3480/4000 frames, 645 s
+snr sweep: 3520/4000 frames, 654 s
+snr sweep: 3560/4000 frames, 663 s
+snr sweep: 3600/4000 frames, 671 s
+snr sweep: 3640/4000 frames, 679 s
+snr sweep: 3680/4000 frames, 687 s
+snr sweep: 3720/4000 frames, 695 s
+snr sweep: 3760/4000 frames, 703 s
+snr sweep: 3800/4000 frames, 711 s
+snr sweep: 3840/4000 frames, 718 s
+snr sweep: 3880/4000 frames, 726 s
+snr sweep: 3920/4000 frames, 733 s
+snr sweep: 3960/4000 frames, 741 s
+snr sweep: 4000/4000 frames, 748 s
+
+BER vs Es/N0 (per data symbol), IBO = 3 dB (NaN = no PA), EVA 500 km/h, step 1 (K=16 bins), Rapp p=2, RC 0.22, LDPC r=1/2 n=3584, LMMSE, 4000 frames
+UNCODED
+case                15      15.5        16      16.5        17      17.5        18      18.5        19      19.5        20      20.5        21      21.5        22      22.5        23
+OTFS          1.09e-01  1.03e-01  9.69e-02  9.11e-02  8.55e-02  8.02e-02  7.50e-02  7.01e-02  6.55e-02  6.10e-02  5.69e-02  5.30e-02  4.93e-02  4.59e-02  4.27e-02  3.98e-02  3.70e-02
+DFT-s         8.17e-02  7.54e-02  6.95e-02  6.38e-02  5.85e-02  5.34e-02  4.87e-02  4.43e-02  4.02e-02  3.64e-02  3.28e-02  2.95e-02  2.65e-02  2.38e-02  2.13e-02  1.90e-02  1.69e-02
+FDSS b=0.3    9.02e-02  8.37e-02  7.75e-02  7.16e-02  6.61e-02  6.08e-02  5.58e-02  5.11e-02  4.67e-02  4.26e-02  3.88e-02  3.53e-02  3.21e-02  2.91e-02  2.64e-02  2.39e-02  2.16e-02
+CODED
+case                15      15.5        16      16.5        17      17.5        18      18.5        19      19.5        20      20.5        21      21.5        22      22.5        23
+OTFS          2.99e-02  2.37e-02  1.86e-02  1.44e-02  1.09e-02  7.92e-03  5.75e-03  4.13e-03  2.96e-03  2.07e-03  1.45e-03  1.02e-03  6.99e-04  4.79e-04  3.27e-04  1.85e-04  8.80e-05
+DFT-s         1.11e-02  8.18e-03  5.94e-03  4.30e-03  3.07e-03  2.11e-03  1.49e-03  9.74e-04  6.85e-04  4.73e-04  3.19e-04  1.87e-04  1.07e-04  7.07e-05  2.93e-05  2.06e-05  1.02e-05
+FDSS b=0.3    1.58e-02  1.21e-02  8.93e-03  6.46e-03  4.61e-03  3.33e-03  2.30e-03  1.63e-03  1.10e-03  8.10e-04  5.54e-04  3.80e-04  2.50e-04  1.21e-04  6.82e-05  4.88e-05  3.06e-05
+min info-bit errors per point (coded, all cases): [79363 58621 42586 30800 22030 15150 10677 6981 4908 3390 2284 1339 765 507 210 148 73]
+CODED FRAME ERROR RATE
+case                15      15.5        16      16.5        17      17.5        18      18.5        19      19.5        20      20.5        21      21.5        22      22.5        23
+OTFS          3.92e-01  3.23e-01  2.61e-01  2.16e-01  1.73e-01  1.35e-01  9.90e-02  7.25e-02  5.35e-02  3.87e-02  2.85e-02  1.98e-02  1.50e-02  9.50e-03  7.00e-03  5.00e-03  2.75e-03
+DFT-s         1.56e-01  1.22e-01  9.02e-02  6.88e-02  4.88e-02  3.52e-02  2.70e-02  1.68e-02  1.23e-02  8.75e-03  6.00e-03  4.50e-03  2.50e-03  1.50e-03  7.50e-04  5.00e-04  5.00e-04
+FDSS b=0.3    2.14e-01  1.72e-01  1.35e-01  1.02e-01  7.47e-02  5.30e-02  4.20e-02  2.95e-02  2.00e-02  1.35e-02  9.75e-03  6.50e-03  5.00e-03  3.25e-03  1.50e-03  1.00e-03  7.50e-04

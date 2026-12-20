@@ -1,0 +1,40 @@
+
+== s1_noPA at 120 km/h (P4v5_EVA_step1_interleaved_a0.22_p2_20261214_203030_v120_s1_noPA_SNR.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS          19.04 [18.67, 19.47]  |   17.57   bracket: x=19.0: err=7355, failed=67 | x=19.5: err=5116, failed=44
+  DFT-s         18.66 [18.27, 19.08]  |   16.91   bracket: x=18.5: err=8031, failed=72 | x=19.0: err=5650, failed=52
+  FDSS b=0.3    19.35 [18.96, 19.81]  |   17.52   bracket: x=19.0: err=9225, failed=81 | x=19.5: err=6435, failed=59
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [0.37383289584275303, [0.22706796068266125, 0.5307178260361822]], "FDSS b=0.3-DFTs": [0.6886028643779127, [0.5586801260173869, 0.8375156520687793]]}
+
+== s1_p2_ibo3 at 120 km/h (P4v5_EVA_step1_interleaved_a0.22_p2_20261214_204723_v120_s1_p2_ibo3_SNR.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS          21.94 [21.53, 22.31]  |   20.52   bracket: x=21.5: err=9708, failed=99 | x=22.0: err=6898, failed=73
+  DFT-s         20.28 [19.88, 20.71]  |   18.47   bracket: x=20.0: err=8878, failed=86 | x=20.5: err=6093, failed=61
+  FDSS b=0.3    20.91 [20.50, 21.38]  |   19.15   bracket: x=20.5: err=9610, failed=90 | x=21.0: err=6734, failed=69
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [1.6596423649452596, [1.4952226224369602, 1.804481498294684]], "FDSS b=0.3-DFTs": [0.6280107786460079, [0.5047088749275075, 0.7683575456237779]]}
+
+== s1_p2_snr18 at 120 km/h (P4v5_EVA_step1_interleaved_a0.22_p2_20261214_210813_v120_s1_p2_snr18_IBO.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS            nan [nan, nan]  |    6.25
+  DFT-s           nan [7.59, 9.90]  |    3.31
+  FDSS b=0.3      nan [nan, nan]  |    4.56
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [NaN, [NaN, NaN]], "FDSS b=0.3-DFTs": [NaN, [NaN, NaN]]}
+
+== s4_noPA at 120 km/h (P4v5_EVA_step4_interleaved_a0.22_p2_20261214_212304_v120_s4_noPA_SNR.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS          19.25 [18.83, 19.66]  |   16.23   bracket: x=19.0: err=2133, failed=69 | x=19.5: err=1500, failed=47
+  DFT-s         19.12 [18.73, 19.59]  |   16.22   bracket: x=19.0: err=1939, failed=63 | x=19.5: err=1396, failed=45
+  FDSS b=0.3    20.11 [19.68, 20.61]  |   17.17   bracket: x=20.0: err=1918, failed=62 | x=20.5: err=1417, failed=47
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [0.1274162051851775, [-0.07300439822409634, 0.31053320863698364]], "FDSS b=0.3-DFTs": [0.9922480490905201, [0.739884120801836, 1.2439835825605023]]}
+
+== s4_p2_ibo3 at 120 km/h (P4v5_EVA_step4_interleaved_a0.22_p2_20261214_213457_v120_s4_p2_ibo3_SNR.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS          21.47 [21.04, 21.85]  |   18.69   bracket: x=21.0: err=2418, failed=88 | x=21.5: err=1761, failed=59
+  DFT-s         20.43 [20.14, 20.78]  |   17.78   bracket: x=20.0: err=2675, failed=87 | x=20.5: err=1686, failed=57
+  FDSS b=0.3    21.36 [20.96, 21.75]  |   18.55   bracket: x=21.0: err=2305, failed=77 | x=21.5: err=1618, failed=56
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [1.0385278172620644, [0.8141899822142117, 1.2079278122731492]], "FDSS b=0.3-DFTs": [0.9217345759883386, [0.6960611327312912, 1.1276206274454]]}
+
+== s4_p2_snr18 at 120 km/h (P4v5_EVA_step4_interleaved_a0.22_p2_20261214_214815_v120_s4_p2_snr18_IBO.mat), 4000 frames; required x for coded BER 1e-3 [95% CI]  |  500 km/h value
+  OTFS            nan [nan, nan]  |    3.79
+  DFT-s           nan [nan, nan]  |    2.65
+  FDSS b=0.3      nan [nan, nan]  |    4.23
+  paired differences (x - DFT-s) at 120 km/h: {"OTFS-DFTs": [NaN, [NaN, NaN]], "FDSS b=0.3-DFTs": [NaN, [NaN, NaN]]}
+
+== operating IBO at 120 km/h, step 1 (mask -30/-35/-40): {"-30": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}, "-35": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}, "-40": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}}
+
+== operating IBO at 120 km/h, step 4 (mask -30/-35/-40): {"-30": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}, "-35": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}, "-40": {"OTFS": Infinity, "DFT-s": Infinity, "FDSS b=0.3": Infinity}}

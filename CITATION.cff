@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper below."
-title: "Simulation code and results: Pulse shaping and Doppler-domain DFT spreading for OTFS under a nonlinear power amplifier"
+title: "Simulation code and results: Coded performance of DFT-spread OTFS behind a nonlinear power amplifier"
 authors:
   - family-names: Benadjina
     given-names: Nassim
@@ -10,15 +10,17 @@ authors:
   - family-names: Lashab
     given-names: Mohamed
     affiliation: "Laboratory of Electronics and New Technologies (LENT), Department of Electronics and Electrical Engineering, Larbi Ben M'hidi University, Oum El Bouaghi, Algeria"
-version: "1.0"
+    orcid: "https://orcid.org/0000-0003-2599-3304"
+version: "1.2.0"
+date-released: "2026-12-17"
 license: MIT
 preferred-citation:
   type: article
-  title: "Pulse Shaping and Doppler-Domain Discrete Fourier Transform Spreading for Orthogonal Time Frequency Space Modulation: Peak-to-Average Power Ratio and Coded Performance under a Nonlinear Power Amplifier"
+  title: "Coded Performance of DFT-Spread OTFS behind a Nonlinear Power Amplifier: Back-Off Gain, Doppler Allocation and the Limits of Pulse Shaping"
   authors:
     - family-names: Benadjina
       given-names: Nassim
     - family-names: Lashab
       given-names: Mohamed
-  journal: "Transactions on Emerging Telecommunications Technologies (submitted)"
+  journal: "International Journal of Communication Systems (submitted)"
   year: 2026

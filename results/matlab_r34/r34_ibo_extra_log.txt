@@ -1,0 +1,599 @@
+=== Paper-4 v6 (ibo) P4v6_r0.75_EVA_step1_a0.22_p2_20261220_131827_r34_s1_p2_snr22 ===
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 4 workers.
+ibo sweep: 40/4000 frames, 42 s
+ibo sweep: 80/4000 frames, 56 s
+ibo sweep: 120/4000 frames, 67 s
+ibo sweep: 160/4000 frames, 79 s
+ibo sweep: 200/4000 frames, 90 s
+ibo sweep: 240/4000 frames, 101 s
+ibo sweep: 280/4000 frames, 112 s
+ibo sweep: 320/4000 frames, 125 s
+ibo sweep: 360/4000 frames, 140 s
+ibo sweep: 400/4000 frames, 155 s
+ibo sweep: 440/4000 frames, 169 s
+ibo sweep: 480/4000 frames, 183 s
+ibo sweep: 520/4000 frames, 197 s
+ibo sweep: 560/4000 frames, 209 s
+ibo sweep: 600/4000 frames, 222 s
+ibo sweep: 640/4000 frames, 234 s
+ibo sweep: 680/4000 frames, 246 s
+ibo sweep: 720/4000 frames, 258 s
+ibo sweep: 760/4000 frames, 270 s
+ibo sweep: 800/4000 frames, 280 s
+ibo sweep: 840/4000 frames, 292 s
+ibo sweep: 880/4000 frames, 303 s
+ibo sweep: 920/4000 frames, 314 s
+ibo sweep: 960/4000 frames, 324 s
+ibo sweep: 1000/4000 frames, 335 s
+ibo sweep: 1040/4000 frames, 346 s
+ibo sweep: 1080/4000 frames, 357 s
+ibo sweep: 1120/4000 frames, 370 s
+ibo sweep: 1160/4000 frames, 382 s
+ibo sweep: 1200/4000 frames, 393 s
+ibo sweep: 1240/4000 frames, 405 s
+ibo sweep: 1280/4000 frames, 418 s
+ibo sweep: 1320/4000 frames, 429 s
+ibo sweep: 1360/4000 frames, 441 s
+ibo sweep: 1400/4000 frames, 452 s
+ibo sweep: 1440/4000 frames, 462 s
+ibo sweep: 1480/4000 frames, 471 s
+ibo sweep: 1520/4000 frames, 481 s
+ibo sweep: 1560/4000 frames, 490 s
+ibo sweep: 1600/4000 frames, 500 s
+ibo sweep: 1640/4000 frames, 510 s
+ibo sweep: 1680/4000 frames, 520 s
+ibo sweep: 1720/4000 frames, 530 s
+ibo sweep: 1760/4000 frames, 540 s
+ibo sweep: 1800/4000 frames, 550 s
+ibo sweep: 1840/4000 frames, 560 s
+ibo sweep: 1880/4000 frames, 570 s
+ibo sweep: 1920/4000 frames, 582 s
+ibo sweep: 1960/4000 frames, 593 s
+ibo sweep: 2000/4000 frames, 604 s
+ibo sweep: 2040/4000 frames, 615 s
+ibo sweep: 2080/4000 frames, 626 s
+ibo sweep: 2120/4000 frames, 636 s
+ibo sweep: 2160/4000 frames, 646 s
+ibo sweep: 2200/4000 frames, 657 s
+ibo sweep: 2240/4000 frames, 666 s
+ibo sweep: 2280/4000 frames, 676 s
+ibo sweep: 2320/4000 frames, 685 s
+ibo sweep: 2360/4000 frames, 695 s
+ibo sweep: 2400/4000 frames, 703 s
+ibo sweep: 2440/4000 frames, 712 s
+ibo sweep: 2480/4000 frames, 721 s
+ibo sweep: 2520/4000 frames, 730 s
+ibo sweep: 2560/4000 frames, 738 s
+ibo sweep: 2600/4000 frames, 746 s
+ibo sweep: 2640/4000 frames, 754 s
+ibo sweep: 2680/4000 frames, 763 s
+ibo sweep: 2720/4000 frames, 771 s
+ibo sweep: 2760/4000 frames, 780 s
+ibo sweep: 2800/4000 frames, 789 s
+ibo sweep: 2840/4000 frames, 798 s
+ibo sweep: 2880/4000 frames, 806 s
+ibo sweep: 2920/4000 frames, 815 s
+ibo sweep: 2960/4000 frames, 825 s
+ibo sweep: 3000/4000 frames, 835 s
+ibo sweep: 3040/4000 frames, 846 s
+ibo sweep: 3080/4000 frames, 857 s
+ibo sweep: 3120/4000 frames, 868 s
+ibo sweep: 3160/4000 frames, 880 s
+ibo sweep: 3200/4000 frames, 890 s
+ibo sweep: 3240/4000 frames, 900 s
+ibo sweep: 3280/4000 frames, 910 s
+ibo sweep: 3320/4000 frames, 920 s
+ibo sweep: 3360/4000 frames, 930 s
+ibo sweep: 3400/4000 frames, 940 s
+ibo sweep: 3440/4000 frames, 949 s
+ibo sweep: 3480/4000 frames, 959 s
+ibo sweep: 3520/4000 frames, 968 s
+ibo sweep: 3560/4000 frames, 978 s
+ibo sweep: 3600/4000 frames, 987 s
+ibo sweep: 3640/4000 frames, 995 s
+ibo sweep: 3680/4000 frames, 1005 s
+ibo sweep: 3720/4000 frames, 1014 s
+ibo sweep: 3760/4000 frames, 1023 s
+ibo sweep: 3800/4000 frames, 1031 s
+ibo sweep: 3840/4000 frames, 1040 s
+ibo sweep: 3880/4000 frames, 1049 s
+ibo sweep: 3920/4000 frames, 1058 s
+ibo sweep: 3960/4000 frames, 1067 s
+ibo sweep: 4000/4000 frames, 1078 s
+
+BER vs IBO, Es/N0 = 22 dB (per data symbol), EVA 500 km/h, step 1 (K=16 bins), Rapp p=2, RC 0.22, LDPC r=0.75 n=3584, LMMSE, RXBW 0.61, 4000 frames
+UNCODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          6.63e-03  1.30e-01  1.12e-01  9.50e-02  7.92e-02  6.51e-02  5.28e-02  4.25e-02  3.41e-02  2.74e-02  2.22e-02  1.82e-02  1.53e-02  1.30e-02  1.14e-02  1.02e-02  9.26e-03  8.59e-03  8.11e-03  7.74e-03  7.47e-03  7.25e-03
+DFT-s         9.21e-03  8.79e-02  6.94e-02  5.39e-02  4.17e-02  3.24e-02  2.57e-02  2.10e-02  1.77e-02  1.53e-02  1.37e-02  1.25e-02  1.17e-02  1.11e-02  1.06e-02  1.03e-02  1.01e-02  9.87e-03  9.72e-03  9.61e-03  9.53e-03  9.46e-03
+FDSS b=0.3    1.16e-02  9.12e-02  7.53e-02  6.13e-02  4.93e-02  3.97e-02  3.20e-02  2.62e-02  2.21e-02  1.91e-02  1.71e-02  1.56e-02  1.46e-02  1.38e-02  1.33e-02  1.28e-02  1.26e-02  1.23e-02  1.22e-02  1.20e-02  1.19e-02  1.19e-02
+CODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          5.09e-04  1.34e-01  1.13e-01  9.05e-02  6.52e-02  3.99e-02  2.16e-02  1.20e-02  7.00e-03  4.41e-03  2.96e-03  2.15e-03  1.64e-03  1.31e-03  1.10e-03  9.34e-04  8.24e-04  7.43e-04  6.78e-04  6.36e-04  6.08e-04  5.89e-04
+DFT-s         3.04e-04  8.63e-02  5.49e-02  2.67e-02  1.13e-02  5.25e-03  2.86e-03  1.82e-03  1.24e-03  8.61e-04  6.78e-04  5.69e-04  5.02e-04  4.51e-04  4.11e-04  3.78e-04  3.61e-04  3.51e-04  3.40e-04  3.34e-04  3.27e-04  3.20e-04
+FDSS b=0.3    5.14e-04  9.49e-02  7.01e-02  4.42e-02  2.23e-02  1.02e-02  5.29e-03  3.13e-03  2.14e-03  1.63e-03  1.26e-03  1.05e-03  9.07e-04  8.17e-04  7.50e-04  6.93e-04  6.51e-04  6.14e-04  5.86e-04  5.72e-04  5.60e-04  5.51e-04
+min info-bit errors per point (coded, all cases): [3267 927811 590032 287455 121796 56407 30715 19586 13378 9261 7294 6114 5393 4845 4421 4059 3883 3769 3654 3587 3513 3442]
+CODED FRAME ERROR RATE
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          1.27e-02  1.00e+00  1.00e+00  1.00e+00  9.52e-01  7.33e-01  4.53e-01  2.66e-01  1.61e-01  1.00e-01  6.93e-02  5.00e-02  3.80e-02  3.07e-02  2.60e-02  2.35e-02  2.03e-02  1.90e-02  1.68e-02  1.52e-02  1.45e-02  1.45e-02
+DFT-s         8.50e-03  1.00e+00  9.04e-01  5.91e-01  2.82e-01  1.38e-01  7.17e-02  4.62e-02  3.35e-02  2.17e-02  1.80e-02  1.35e-02  1.23e-02  1.10e-02  1.05e-02  9.00e-03  8.50e-03  8.50e-03  8.50e-03  8.50e-03  8.50e-03  8.50e-03
+FDSS b=0.3    1.40e-02  1.00e+00  9.86e-01  8.36e-01  5.39e-01  2.63e-01  1.34e-01  8.03e-02  5.27e-02  4.13e-02  3.12e-02  2.70e-02  2.35e-02  2.13e-02  1.92e-02  1.80e-02  1.75e-02  1.70e-02  1.58e-02  1.52e-02  1.50e-02  1.47e-02
+=== Paper-4 v6 (ibo) P4v6_r0.75_EVA_step1_a0.22_p2_20261220_133625_r34_s1_p2_snr23 ===
+ibo sweep: 40/4000 frames, 10 s
+ibo sweep: 80/4000 frames, 21 s
+ibo sweep: 120/4000 frames, 31 s
+ibo sweep: 160/4000 frames, 42 s
+ibo sweep: 200/4000 frames, 52 s
+ibo sweep: 240/4000 frames, 63 s
+ibo sweep: 280/4000 frames, 73 s
+ibo sweep: 320/4000 frames, 82 s
+ibo sweep: 360/4000 frames, 92 s
+ibo sweep: 400/4000 frames, 102 s
+ibo sweep: 440/4000 frames, 111 s
+ibo sweep: 480/4000 frames, 120 s
+ibo sweep: 520/4000 frames, 129 s
+ibo sweep: 560/4000 frames, 138 s
+ibo sweep: 600/4000 frames, 146 s
+ibo sweep: 640/4000 frames, 155 s
+ibo sweep: 680/4000 frames, 163 s
+ibo sweep: 720/4000 frames, 172 s
+ibo sweep: 760/4000 frames, 180 s
+ibo sweep: 800/4000 frames, 188 s
+ibo sweep: 840/4000 frames, 196 s
+ibo sweep: 880/4000 frames, 204 s
+ibo sweep: 920/4000 frames, 212 s
+ibo sweep: 960/4000 frames, 221 s
+ibo sweep: 1000/4000 frames, 229 s
+ibo sweep: 1040/4000 frames, 238 s
+ibo sweep: 1080/4000 frames, 247 s
+ibo sweep: 1120/4000 frames, 257 s
+ibo sweep: 1160/4000 frames, 270 s
+ibo sweep: 1200/4000 frames, 282 s
+ibo sweep: 1240/4000 frames, 294 s
+ibo sweep: 1280/4000 frames, 305 s
+ibo sweep: 1320/4000 frames, 316 s
+ibo sweep: 1360/4000 frames, 329 s
+ibo sweep: 1400/4000 frames, 341 s
+ibo sweep: 1440/4000 frames, 352 s
+ibo sweep: 1480/4000 frames, 362 s
+ibo sweep: 1520/4000 frames, 373 s
+ibo sweep: 1560/4000 frames, 383 s
+ibo sweep: 1600/4000 frames, 393 s
+ibo sweep: 1640/4000 frames, 402 s
+ibo sweep: 1680/4000 frames, 412 s
+ibo sweep: 1720/4000 frames, 422 s
+ibo sweep: 1760/4000 frames, 431 s
+ibo sweep: 1800/4000 frames, 440 s
+ibo sweep: 1840/4000 frames, 449 s
+ibo sweep: 1880/4000 frames, 459 s
+ibo sweep: 1920/4000 frames, 468 s
+ibo sweep: 1960/4000 frames, 476 s
+ibo sweep: 2000/4000 frames, 485 s
+ibo sweep: 2040/4000 frames, 494 s
+ibo sweep: 2080/4000 frames, 502 s
+ibo sweep: 2120/4000 frames, 511 s
+ibo sweep: 2160/4000 frames, 520 s
+ibo sweep: 2200/4000 frames, 529 s
+ibo sweep: 2240/4000 frames, 539 s
+ibo sweep: 2280/4000 frames, 549 s
+ibo sweep: 2320/4000 frames, 559 s
+ibo sweep: 2360/4000 frames, 570 s
+ibo sweep: 2400/4000 frames, 582 s
+ibo sweep: 2440/4000 frames, 594 s
+ibo sweep: 2480/4000 frames, 605 s
+ibo sweep: 2520/4000 frames, 616 s
+ibo sweep: 2560/4000 frames, 627 s
+ibo sweep: 2600/4000 frames, 638 s
+ibo sweep: 2640/4000 frames, 649 s
+ibo sweep: 2680/4000 frames, 660 s
+ibo sweep: 2720/4000 frames, 671 s
+ibo sweep: 2760/4000 frames, 681 s
+ibo sweep: 2800/4000 frames, 691 s
+ibo sweep: 2840/4000 frames, 701 s
+ibo sweep: 2880/4000 frames, 710 s
+ibo sweep: 2920/4000 frames, 719 s
+ibo sweep: 2960/4000 frames, 729 s
+ibo sweep: 3000/4000 frames, 738 s
+ibo sweep: 3040/4000 frames, 747 s
+ibo sweep: 3080/4000 frames, 756 s
+ibo sweep: 3120/4000 frames, 764 s
+ibo sweep: 3160/4000 frames, 773 s
+ibo sweep: 3200/4000 frames, 782 s
+ibo sweep: 3240/4000 frames, 791 s
+ibo sweep: 3280/4000 frames, 799 s
+ibo sweep: 3320/4000 frames, 809 s
+ibo sweep: 3360/4000 frames, 818 s
+ibo sweep: 3400/4000 frames, 827 s
+ibo sweep: 3440/4000 frames, 837 s
+ibo sweep: 3480/4000 frames, 847 s
+ibo sweep: 3520/4000 frames, 857 s
+ibo sweep: 3560/4000 frames, 869 s
+ibo sweep: 3600/4000 frames, 881 s
+ibo sweep: 3640/4000 frames, 891 s
+ibo sweep: 3680/4000 frames, 903 s
+ibo sweep: 3720/4000 frames, 915 s
+ibo sweep: 3760/4000 frames, 925 s
+ibo sweep: 3800/4000 frames, 935 s
+ibo sweep: 3840/4000 frames, 946 s
+ibo sweep: 3880/4000 frames, 955 s
+ibo sweep: 3920/4000 frames, 965 s
+ibo sweep: 3960/4000 frames, 974 s
+ibo sweep: 4000/4000 frames, 984 s
+
+BER vs IBO, Es/N0 = 23 dB (per data symbol), EVA 500 km/h, step 1 (K=16 bins), Rapp p=2, RC 0.22, LDPC r=0.75 n=3584, LMMSE, RXBW 0.61, 4000 frames
+UNCODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          4.20e-03  1.26e-01  1.08e-01  9.02e-02  7.39e-02  5.95e-02  4.71e-02  3.68e-02  2.86e-02  2.22e-02  1.74e-02  1.38e-02  1.12e-02  9.26e-03  7.87e-03  6.89e-03  6.17e-03  5.66e-03  5.29e-03  5.01e-03  4.80e-03  4.65e-03
+DFT-s         6.69e-03  8.38e-02  6.46e-02  4.87e-02  3.63e-02  2.74e-02  2.10e-02  1.67e-02  1.37e-02  1.17e-02  1.03e-02  9.34e-03  8.66e-03  8.16e-03  7.81e-03  7.54e-03  7.34e-03  7.19e-03  7.07e-03  6.99e-03  6.93e-03  6.87e-03
+FDSS b=0.3    8.53e-03  8.70e-02  7.06e-02  5.62e-02  4.42e-02  3.45e-02  2.70e-02  2.14e-02  1.76e-02  1.49e-02  1.31e-02  1.18e-02  1.09e-02  1.03e-02  9.86e-03  9.55e-03  9.31e-03  9.13e-03  9.00e-03  8.90e-03  8.82e-03  8.76e-03
+CODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          2.23e-04  1.31e-01  1.08e-01  8.45e-02  5.66e-02  3.02e-02  1.44e-02  7.18e-03  3.86e-03  2.29e-03  1.50e-03  1.06e-03  7.64e-04  5.95e-04  4.75e-04  4.03e-04  3.66e-04  3.30e-04  3.02e-04  2.81e-04  2.70e-04  2.59e-04
+DFT-s         1.20e-04  8.15e-02  4.73e-02  1.92e-02  6.90e-03  2.77e-03  1.44e-03  8.13e-04  5.35e-04  4.00e-04  3.10e-04  2.37e-04  1.99e-04  1.82e-04  1.69e-04  1.65e-04  1.59e-04  1.48e-04  1.42e-04  1.37e-04  1.31e-04  1.27e-04
+FDSS b=0.3    2.00e-04  9.09e-02  6.48e-02  3.69e-02  1.58e-02  6.02e-03  2.77e-03  1.62e-03  1.05e-03  7.38e-04  5.66e-04  4.26e-04  3.48e-04  3.12e-04  2.93e-04  2.74e-04  2.60e-04  2.47e-04  2.39e-04  2.31e-04  2.24e-04  2.21e-04
+min info-bit errors per point (coded, all cases): [1287 876353 508645 206697 74162 29746 15522 8745 5752 4299 3333 2549 2138 1954 1820 1777 1714 1587 1526 1469 1405 1368]
+CODED FRAME ERROR RATE
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          5.75e-03  1.00e+00  1.00e+00  1.00e+00  9.28e-01  6.27e-01  3.30e-01  1.77e-01  9.48e-02  5.53e-02  3.75e-02  2.72e-02  1.98e-02  1.52e-02  1.15e-02  9.50e-03  8.75e-03  7.75e-03  7.50e-03  7.75e-03  7.25e-03  7.00e-03
+DFT-s         3.00e-03  1.00e+00  8.69e-01  4.74e-01  1.91e-01  7.77e-02  3.93e-02  2.27e-02  1.47e-02  1.03e-02  8.25e-03  6.75e-03  5.50e-03  4.75e-03  4.50e-03  3.75e-03  3.75e-03  4.00e-03  3.75e-03  3.75e-03  3.50e-03  3.50e-03
+FDSS b=0.3    5.50e-03  1.00e+00  9.82e-01  7.91e-01  4.34e-01  1.73e-01  7.85e-02  4.25e-02  2.88e-02  1.95e-02  1.58e-02  1.25e-02  9.00e-03  7.75e-03  7.50e-03  7.00e-03  6.75e-03  6.75e-03  6.50e-03  6.25e-03  6.25e-03  6.25e-03
+=== Paper-4 v6 (ibo) P4v6_r0.75_EVA_step1_a0.22_p2_20261220_135249_r34_s1_p2_snr24 ===
+ibo sweep: 40/4000 frames, 9 s
+ibo sweep: 80/4000 frames, 18 s
+ibo sweep: 120/4000 frames, 27 s
+ibo sweep: 160/4000 frames, 36 s
+ibo sweep: 200/4000 frames, 44 s
+ibo sweep: 240/4000 frames, 53 s
+ibo sweep: 280/4000 frames, 61 s
+ibo sweep: 320/4000 frames, 69 s
+ibo sweep: 360/4000 frames, 78 s
+ibo sweep: 400/4000 frames, 87 s
+ibo sweep: 440/4000 frames, 96 s
+ibo sweep: 480/4000 frames, 106 s
+ibo sweep: 520/4000 frames, 115 s
+ibo sweep: 560/4000 frames, 126 s
+ibo sweep: 600/4000 frames, 136 s
+ibo sweep: 640/4000 frames, 147 s
+ibo sweep: 680/4000 frames, 158 s
+ibo sweep: 720/4000 frames, 168 s
+ibo sweep: 760/4000 frames, 179 s
+ibo sweep: 800/4000 frames, 189 s
+ibo sweep: 840/4000 frames, 199 s
+ibo sweep: 880/4000 frames, 209 s
+ibo sweep: 920/4000 frames, 218 s
+ibo sweep: 960/4000 frames, 228 s
+ibo sweep: 1000/4000 frames, 237 s
+ibo sweep: 1040/4000 frames, 246 s
+ibo sweep: 1080/4000 frames, 255 s
+ibo sweep: 1120/4000 frames, 264 s
+ibo sweep: 1160/4000 frames, 273 s
+ibo sweep: 1200/4000 frames, 282 s
+ibo sweep: 1240/4000 frames, 291 s
+ibo sweep: 1280/4000 frames, 299 s
+ibo sweep: 1320/4000 frames, 308 s
+ibo sweep: 1360/4000 frames, 317 s
+ibo sweep: 1400/4000 frames, 326 s
+ibo sweep: 1440/4000 frames, 334 s
+ibo sweep: 1480/4000 frames, 343 s
+ibo sweep: 1520/4000 frames, 352 s
+ibo sweep: 1560/4000 frames, 362 s
+ibo sweep: 1600/4000 frames, 372 s
+ibo sweep: 1640/4000 frames, 382 s
+ibo sweep: 1680/4000 frames, 393 s
+ibo sweep: 1720/4000 frames, 404 s
+ibo sweep: 1760/4000 frames, 414 s
+ibo sweep: 1800/4000 frames, 425 s
+ibo sweep: 1840/4000 frames, 435 s
+ibo sweep: 1880/4000 frames, 445 s
+ibo sweep: 1920/4000 frames, 455 s
+ibo sweep: 1960/4000 frames, 465 s
+ibo sweep: 2000/4000 frames, 474 s
+ibo sweep: 2040/4000 frames, 483 s
+ibo sweep: 2080/4000 frames, 493 s
+ibo sweep: 2120/4000 frames, 502 s
+ibo sweep: 2160/4000 frames, 510 s
+ibo sweep: 2200/4000 frames, 519 s
+ibo sweep: 2240/4000 frames, 528 s
+ibo sweep: 2280/4000 frames, 537 s
+ibo sweep: 2320/4000 frames, 545 s
+ibo sweep: 2360/4000 frames, 554 s
+ibo sweep: 2400/4000 frames, 562 s
+ibo sweep: 2440/4000 frames, 571 s
+ibo sweep: 2480/4000 frames, 580 s
+ibo sweep: 2520/4000 frames, 589 s
+ibo sweep: 2560/4000 frames, 597 s
+ibo sweep: 2600/4000 frames, 606 s
+ibo sweep: 2640/4000 frames, 616 s
+ibo sweep: 2680/4000 frames, 627 s
+ibo sweep: 2720/4000 frames, 637 s
+ibo sweep: 2760/4000 frames, 648 s
+ibo sweep: 2800/4000 frames, 659 s
+ibo sweep: 2840/4000 frames, 670 s
+ibo sweep: 2880/4000 frames, 680 s
+ibo sweep: 2920/4000 frames, 690 s
+ibo sweep: 2960/4000 frames, 700 s
+ibo sweep: 3000/4000 frames, 710 s
+ibo sweep: 3040/4000 frames, 719 s
+ibo sweep: 3080/4000 frames, 728 s
+ibo sweep: 3120/4000 frames, 737 s
+ibo sweep: 3160/4000 frames, 747 s
+ibo sweep: 3200/4000 frames, 756 s
+ibo sweep: 3240/4000 frames, 765 s
+ibo sweep: 3280/4000 frames, 773 s
+ibo sweep: 3320/4000 frames, 782 s
+ibo sweep: 3360/4000 frames, 791 s
+ibo sweep: 3400/4000 frames, 800 s
+ibo sweep: 3440/4000 frames, 808 s
+ibo sweep: 3480/4000 frames, 816 s
+ibo sweep: 3520/4000 frames, 825 s
+ibo sweep: 3560/4000 frames, 834 s
+ibo sweep: 3600/4000 frames, 843 s
+ibo sweep: 3640/4000 frames, 853 s
+ibo sweep: 3680/4000 frames, 863 s
+ibo sweep: 3720/4000 frames, 873 s
+ibo sweep: 3760/4000 frames, 883 s
+ibo sweep: 3800/4000 frames, 894 s
+ibo sweep: 3840/4000 frames, 905 s
+ibo sweep: 3880/4000 frames, 916 s
+ibo sweep: 3920/4000 frames, 927 s
+ibo sweep: 3960/4000 frames, 937 s
+ibo sweep: 4000/4000 frames, 947 s
+
+BER vs IBO, Es/N0 = 24 dB (per data symbol), EVA 500 km/h, step 1 (K=16 bins), Rapp p=2, RC 0.22, LDPC r=0.75 n=3584, LMMSE, RXBW 0.61, 4000 frames
+UNCODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          2.56e-03  1.23e-01  1.04e-01  8.59e-02  6.91e-02  5.45e-02  4.20e-02  3.19e-02  2.40e-02  1.79e-02  1.35e-02  1.03e-02  8.03e-03  6.43e-03  5.32e-03  4.54e-03  3.99e-03  3.60e-03  3.32e-03  3.14e-03  2.99e-03  2.87e-03
+DFT-s         4.81e-03  8.02e-02  6.03e-02  4.40e-02  3.17e-02  2.30e-02  1.71e-02  1.32e-02  1.06e-02  8.83e-03  7.67e-03  6.88e-03  6.33e-03  5.94e-03  5.66e-03  5.45e-03  5.30e-03  5.18e-03  5.10e-03  5.04e-03  4.99e-03  4.95e-03
+FDSS b=0.3    6.21e-03  8.35e-02  6.66e-02  5.20e-02  3.98e-02  3.01e-02  2.27e-02  1.75e-02  1.39e-02  1.15e-02  9.88e-03  8.82e-03  8.11e-03  7.61e-03  7.26e-03  7.00e-03  6.82e-03  6.68e-03  6.57e-03  6.49e-03  6.43e-03  6.38e-03
+CODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          8.84e-05  1.28e-01  1.04e-01  7.89e-02  4.88e-02  2.19e-02  9.07e-03  4.02e-03  2.00e-03  1.17e-03  7.02e-04  4.71e-04  3.29e-04  2.68e-04  2.07e-04  1.79e-04  1.57e-04  1.44e-04  1.25e-04  1.14e-04  1.08e-04  1.01e-04
+DFT-s         4.51e-05  7.72e-02  4.04e-02  1.35e-02  3.83e-03  1.44e-03  6.41e-04  3.60e-04  2.25e-04  1.56e-04  1.17e-04  1.01e-04  8.82e-05  7.88e-05  7.13e-05  6.57e-05  6.20e-05  5.92e-05  5.65e-05  5.46e-05  5.13e-05  4.94e-05
+FDSS b=0.3    7.79e-05  8.76e-02  6.01e-02  3.07e-02  1.08e-02  3.41e-03  1.42e-03  7.72e-04  4.36e-04  3.02e-04  2.11e-04  1.61e-04  1.39e-04  1.28e-04  1.16e-04  1.08e-04  1.02e-04  9.43e-05  8.96e-05  8.62e-05  8.50e-05  8.37e-05
+min info-bit errors per point (coded, all cases): [485 830522 434784 144663 41160 15491 6895 3867 2423 1674 1260 1090 948 847 767 706 667 636 607 587 552 531]
+CODED FRAME ERROR RATE
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          3.00e-03  1.00e+00  1.00e+00  1.00e+00  8.97e-01  5.09e-01  2.33e-01  1.06e-01  5.30e-02  3.20e-02  1.87e-02  1.23e-02  8.75e-03  7.50e-03  6.00e-03  5.25e-03  5.00e-03  4.50e-03  4.25e-03  3.75e-03  3.75e-03  3.75e-03
+DFT-s         1.50e-03  1.00e+00  8.28e-01  3.73e-01  1.16e-01  4.35e-02  1.95e-02  1.05e-02  6.25e-03  4.75e-03  3.00e-03  2.75e-03  2.50e-03  2.50e-03  2.25e-03  2.00e-03  2.00e-03  2.00e-03  1.75e-03  1.75e-03  1.75e-03  1.50e-03
+FDSS b=0.3    2.00e-03  1.00e+00  9.78e-01  7.42e-01  3.35e-01  1.10e-01  4.25e-02  2.35e-02  1.27e-02  8.00e-03  6.25e-03  5.00e-03  3.50e-03  3.25e-03  2.75e-03  2.75e-03  2.50e-03  2.50e-03  2.50e-03  2.00e-03  2.00e-03  2.00e-03
+=== Paper-4 v6 (ibo) P4v6_r0.75_EVA_step4_a0.22_p2_20261220_140836_r34_s4_p2_snr23 ===
+ibo sweep: 40/4000 frames, 7 s
+ibo sweep: 80/4000 frames, 14 s
+ibo sweep: 120/4000 frames, 22 s
+ibo sweep: 160/4000 frames, 29 s
+ibo sweep: 200/4000 frames, 36 s
+ibo sweep: 240/4000 frames, 42 s
+ibo sweep: 280/4000 frames, 49 s
+ibo sweep: 320/4000 frames, 56 s
+ibo sweep: 360/4000 frames, 62 s
+ibo sweep: 400/4000 frames, 69 s
+ibo sweep: 440/4000 frames, 75 s
+ibo sweep: 480/4000 frames, 81 s
+ibo sweep: 520/4000 frames, 88 s
+ibo sweep: 560/4000 frames, 94 s
+ibo sweep: 600/4000 frames, 100 s
+ibo sweep: 640/4000 frames, 107 s
+ibo sweep: 680/4000 frames, 113 s
+ibo sweep: 720/4000 frames, 119 s
+ibo sweep: 760/4000 frames, 125 s
+ibo sweep: 800/4000 frames, 132 s
+ibo sweep: 840/4000 frames, 138 s
+ibo sweep: 880/4000 frames, 144 s
+ibo sweep: 920/4000 frames, 151 s
+ibo sweep: 960/4000 frames, 158 s
+ibo sweep: 1000/4000 frames, 165 s
+ibo sweep: 1040/4000 frames, 172 s
+ibo sweep: 1080/4000 frames, 179 s
+ibo sweep: 1120/4000 frames, 187 s
+ibo sweep: 1160/4000 frames, 195 s
+ibo sweep: 1200/4000 frames, 202 s
+ibo sweep: 1240/4000 frames, 210 s
+ibo sweep: 1280/4000 frames, 219 s
+ibo sweep: 1320/4000 frames, 227 s
+ibo sweep: 1360/4000 frames, 234 s
+ibo sweep: 1400/4000 frames, 240 s
+ibo sweep: 1440/4000 frames, 247 s
+ibo sweep: 1480/4000 frames, 254 s
+ibo sweep: 1520/4000 frames, 261 s
+ibo sweep: 1560/4000 frames, 267 s
+ibo sweep: 1600/4000 frames, 274 s
+ibo sweep: 1640/4000 frames, 280 s
+ibo sweep: 1680/4000 frames, 287 s
+ibo sweep: 1720/4000 frames, 293 s
+ibo sweep: 1760/4000 frames, 299 s
+ibo sweep: 1800/4000 frames, 305 s
+ibo sweep: 1840/4000 frames, 311 s
+ibo sweep: 1880/4000 frames, 317 s
+ibo sweep: 1920/4000 frames, 323 s
+ibo sweep: 1960/4000 frames, 329 s
+ibo sweep: 2000/4000 frames, 335 s
+ibo sweep: 2040/4000 frames, 341 s
+ibo sweep: 2080/4000 frames, 347 s
+ibo sweep: 2120/4000 frames, 353 s
+ibo sweep: 2160/4000 frames, 358 s
+ibo sweep: 2200/4000 frames, 364 s
+ibo sweep: 2240/4000 frames, 370 s
+ibo sweep: 2280/4000 frames, 375 s
+ibo sweep: 2320/4000 frames, 381 s
+ibo sweep: 2360/4000 frames, 386 s
+ibo sweep: 2400/4000 frames, 392 s
+ibo sweep: 2440/4000 frames, 398 s
+ibo sweep: 2480/4000 frames, 404 s
+ibo sweep: 2520/4000 frames, 410 s
+ibo sweep: 2560/4000 frames, 416 s
+ibo sweep: 2600/4000 frames, 422 s
+ibo sweep: 2640/4000 frames, 428 s
+ibo sweep: 2680/4000 frames, 435 s
+ibo sweep: 2720/4000 frames, 441 s
+ibo sweep: 2760/4000 frames, 448 s
+ibo sweep: 2800/4000 frames, 455 s
+ibo sweep: 2840/4000 frames, 462 s
+ibo sweep: 2880/4000 frames, 470 s
+ibo sweep: 2920/4000 frames, 477 s
+ibo sweep: 2960/4000 frames, 484 s
+ibo sweep: 3000/4000 frames, 491 s
+ibo sweep: 3040/4000 frames, 497 s
+ibo sweep: 3080/4000 frames, 504 s
+ibo sweep: 3120/4000 frames, 511 s
+ibo sweep: 3160/4000 frames, 517 s
+ibo sweep: 3200/4000 frames, 524 s
+ibo sweep: 3240/4000 frames, 530 s
+ibo sweep: 3280/4000 frames, 537 s
+ibo sweep: 3320/4000 frames, 543 s
+ibo sweep: 3360/4000 frames, 549 s
+ibo sweep: 3400/4000 frames, 555 s
+ibo sweep: 3440/4000 frames, 561 s
+ibo sweep: 3480/4000 frames, 567 s
+ibo sweep: 3520/4000 frames, 573 s
+ibo sweep: 3560/4000 frames, 579 s
+ibo sweep: 3600/4000 frames, 585 s
+ibo sweep: 3640/4000 frames, 591 s
+ibo sweep: 3680/4000 frames, 597 s
+ibo sweep: 3720/4000 frames, 602 s
+ibo sweep: 3760/4000 frames, 608 s
+ibo sweep: 3800/4000 frames, 614 s
+ibo sweep: 3840/4000 frames, 620 s
+ibo sweep: 3880/4000 frames, 625 s
+ibo sweep: 3920/4000 frames, 631 s
+ibo sweep: 3960/4000 frames, 636 s
+ibo sweep: 4000/4000 frames, 642 s
+
+BER vs IBO, Es/N0 = 23 dB (per data symbol), EVA 500 km/h, step 4 (K=4 bins), Rapp p=2, RC 0.22, LDPC r=0.75 n=896, LMMSE, RXBW 0.61, 4000 frames
+UNCODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          2.01e-03  1.14e-01  9.52e-02  7.75e-02  6.17e-02  4.81e-02  3.69e-02  2.77e-02  2.06e-02  1.51e-02  1.11e-02  8.30e-03  6.36e-03  4.97e-03  4.04e-03  3.43e-03  3.01e-03  2.73e-03  2.53e-03  2.40e-03  2.29e-03  2.22e-03
+DFT-s         2.13e-03  8.00e-02  6.06e-02  4.46e-02  3.18e-02  2.24e-02  1.57e-02  1.11e-02  8.13e-03  6.17e-03  4.90e-03  4.04e-03  3.46e-03  3.08e-03  2.82e-03  2.64e-03  2.51e-03  2.42e-03  2.35e-03  2.30e-03  2.26e-03  2.23e-03
+FDSS b=0.3    3.39e-03  8.17e-02  6.46e-02  4.98e-02  3.73e-02  2.74e-02  1.99e-02  1.46e-02  1.08e-02  8.36e-03  6.76e-03  5.72e-03  5.02e-03  4.56e-03  4.24e-03  4.02e-03  3.86e-03  3.74e-03  3.66e-03  3.60e-03  3.55e-03  3.52e-03
+CODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          6.62e-05  1.15e-01  9.11e-02  6.41e-02  3.47e-02  1.44e-02  5.64e-03  2.33e-03  1.06e-03  5.85e-04  3.43e-04  2.65e-04  1.89e-04  1.55e-04  1.26e-04  1.02e-04  9.71e-05  8.48e-05  8.30e-05  7.81e-05  8.00e-05  7.63e-05
+DFT-s         7.96e-05  6.08e-02  2.58e-02  8.54e-03  2.96e-03  1.30e-03  6.99e-04  3.99e-04  2.52e-04  2.00e-04  1.62e-04  1.53e-04  1.34e-04  1.18e-04  1.14e-04  1.08e-04  1.00e-04  9.52e-05  9.30e-05  8.89e-05  8.82e-05  8.97e-05
+FDSS b=0.3    2.34e-04  6.97e-02  3.69e-02  1.37e-02  5.16e-03  2.24e-03  1.20e-03  7.92e-04  5.86e-04  4.48e-04  3.92e-04  3.67e-04  3.24e-04  3.07e-04  2.94e-04  2.78e-04  2.53e-04  2.47e-04  2.39e-04  2.43e-04  2.34e-04  2.33e-04
+min info-bit errors per point (coded, all cases): [178 163517 69466 22956 7956 3483 1880 1072 677 538 435 412 361 317 306 273 261 228 223 210 215 205]
+CODED FRAME ERROR RATE
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          1.75e-03  1.00e+00  9.99e-01  9.62e-01  7.19e-01  3.56e-01  1.55e-01  6.70e-02  2.97e-02  1.58e-02  1.00e-02  7.25e-03  5.25e-03  4.75e-03  3.75e-03  2.75e-03  2.75e-03  2.50e-03  2.50e-03  2.25e-03  2.25e-03  2.25e-03
+DFT-s         1.75e-03  9.65e-01  5.80e-01  2.34e-01  8.48e-02  3.50e-02  1.92e-02  1.10e-02  6.00e-03  4.25e-03  3.25e-03  3.00e-03  2.75e-03  2.50e-03  2.25e-03  2.25e-03  2.25e-03  2.25e-03  2.25e-03  2.00e-03  2.00e-03  2.00e-03
+FDSS b=0.3    6.00e-03  9.94e-01  7.74e-01  3.54e-01  1.46e-01  6.22e-02  2.83e-02  1.80e-02  1.43e-02  1.00e-02  9.50e-03  8.00e-03  7.75e-03  7.50e-03  7.25e-03  7.25e-03  6.75e-03  6.50e-03  6.25e-03  6.50e-03  6.50e-03  6.00e-03
+=== Paper-4 v6 (ibo) P4v6_r0.75_EVA_step4_a0.22_p2_20261220_141918_r34_s4_p2_snr24 ===
+ibo sweep: 40/4000 frames, 6 s
+ibo sweep: 80/4000 frames, 11 s
+ibo sweep: 120/4000 frames, 17 s
+ibo sweep: 160/4000 frames, 23 s
+ibo sweep: 200/4000 frames, 29 s
+ibo sweep: 240/4000 frames, 35 s
+ibo sweep: 280/4000 frames, 41 s
+ibo sweep: 320/4000 frames, 47 s
+ibo sweep: 360/4000 frames, 54 s
+ibo sweep: 400/4000 frames, 60 s
+ibo sweep: 440/4000 frames, 67 s
+ibo sweep: 480/4000 frames, 74 s
+ibo sweep: 520/4000 frames, 81 s
+ibo sweep: 560/4000 frames, 89 s
+ibo sweep: 600/4000 frames, 96 s
+ibo sweep: 640/4000 frames, 103 s
+ibo sweep: 680/4000 frames, 110 s
+ibo sweep: 720/4000 frames, 117 s
+ibo sweep: 760/4000 frames, 124 s
+ibo sweep: 800/4000 frames, 131 s
+ibo sweep: 840/4000 frames, 137 s
+ibo sweep: 880/4000 frames, 144 s
+ibo sweep: 920/4000 frames, 150 s
+ibo sweep: 960/4000 frames, 157 s
+ibo sweep: 1000/4000 frames, 163 s
+ibo sweep: 1040/4000 frames, 169 s
+ibo sweep: 1080/4000 frames, 175 s
+ibo sweep: 1120/4000 frames, 182 s
+ibo sweep: 1160/4000 frames, 188 s
+ibo sweep: 1200/4000 frames, 194 s
+ibo sweep: 1240/4000 frames, 200 s
+ibo sweep: 1280/4000 frames, 206 s
+ibo sweep: 1320/4000 frames, 212 s
+ibo sweep: 1360/4000 frames, 217 s
+ibo sweep: 1400/4000 frames, 223 s
+ibo sweep: 1440/4000 frames, 229 s
+ibo sweep: 1480/4000 frames, 234 s
+ibo sweep: 1520/4000 frames, 240 s
+ibo sweep: 1560/4000 frames, 245 s
+ibo sweep: 1600/4000 frames, 251 s
+ibo sweep: 1640/4000 frames, 257 s
+ibo sweep: 1680/4000 frames, 262 s
+ibo sweep: 1720/4000 frames, 268 s
+ibo sweep: 1760/4000 frames, 274 s
+ibo sweep: 1800/4000 frames, 280 s
+ibo sweep: 1840/4000 frames, 286 s
+ibo sweep: 1880/4000 frames, 292 s
+ibo sweep: 1920/4000 frames, 298 s
+ibo sweep: 1960/4000 frames, 304 s
+ibo sweep: 2000/4000 frames, 311 s
+ibo sweep: 2040/4000 frames, 317 s
+ibo sweep: 2080/4000 frames, 324 s
+ibo sweep: 2120/4000 frames, 331 s
+ibo sweep: 2160/4000 frames, 338 s
+ibo sweep: 2200/4000 frames, 345 s
+ibo sweep: 2240/4000 frames, 352 s
+ibo sweep: 2280/4000 frames, 359 s
+ibo sweep: 2320/4000 frames, 366 s
+ibo sweep: 2360/4000 frames, 373 s
+ibo sweep: 2400/4000 frames, 379 s
+ibo sweep: 2440/4000 frames, 386 s
+ibo sweep: 2480/4000 frames, 392 s
+ibo sweep: 2520/4000 frames, 399 s
+ibo sweep: 2560/4000 frames, 405 s
+ibo sweep: 2600/4000 frames, 411 s
+ibo sweep: 2640/4000 frames, 417 s
+ibo sweep: 2680/4000 frames, 423 s
+ibo sweep: 2720/4000 frames, 429 s
+ibo sweep: 2760/4000 frames, 436 s
+ibo sweep: 2800/4000 frames, 442 s
+ibo sweep: 2840/4000 frames, 447 s
+ibo sweep: 2880/4000 frames, 453 s
+ibo sweep: 2920/4000 frames, 459 s
+ibo sweep: 2960/4000 frames, 465 s
+ibo sweep: 3000/4000 frames, 471 s
+ibo sweep: 3040/4000 frames, 477 s
+ibo sweep: 3080/4000 frames, 482 s
+ibo sweep: 3120/4000 frames, 488 s
+ibo sweep: 3160/4000 frames, 494 s
+ibo sweep: 3200/4000 frames, 499 s
+ibo sweep: 3240/4000 frames, 506 s
+ibo sweep: 3280/4000 frames, 511 s
+ibo sweep: 3320/4000 frames, 517 s
+ibo sweep: 3360/4000 frames, 523 s
+ibo sweep: 3400/4000 frames, 529 s
+ibo sweep: 3440/4000 frames, 535 s
+ibo sweep: 3480/4000 frames, 541 s
+ibo sweep: 3520/4000 frames, 547 s
+ibo sweep: 3560/4000 frames, 554 s
+ibo sweep: 3600/4000 frames, 560 s
+ibo sweep: 3640/4000 frames, 567 s
+ibo sweep: 3680/4000 frames, 574 s
+ibo sweep: 3720/4000 frames, 581 s
+ibo sweep: 3760/4000 frames, 588 s
+ibo sweep: 3800/4000 frames, 595 s
+ibo sweep: 3840/4000 frames, 603 s
+ibo sweep: 3880/4000 frames, 610 s
+ibo sweep: 3920/4000 frames, 617 s
+ibo sweep: 3960/4000 frames, 624 s
+ibo sweep: 4000/4000 frames, 630 s
+
+BER vs IBO, Es/N0 = 24 dB (per data symbol), EVA 500 km/h, step 4 (K=4 bins), Rapp p=2, RC 0.22, LDPC r=0.75 n=896, LMMSE, RXBW 0.61, 4000 frames
+UNCODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          1.15e-03  1.12e-01  9.20e-02  7.39e-02  5.80e-02  4.44e-02  3.31e-02  2.43e-02  1.74e-02  1.23e-02  8.63e-03  6.09e-03  4.44e-03  3.31e-03  2.59e-03  2.12e-03  1.82e-03  1.61e-03  1.47e-03  1.38e-03  1.32e-03  1.27e-03
+DFT-s         1.23e-03  7.70e-02  5.70e-02  4.06e-02  2.79e-02  1.87e-02  1.25e-02  8.42e-03  5.86e-03  4.23e-03  3.20e-03  2.55e-03  2.13e-03  1.86e-03  1.67e-03  1.56e-03  1.47e-03  1.41e-03  1.36e-03  1.33e-03  1.31e-03  1.29e-03
+FDSS b=0.3    2.02e-03  7.86e-02  6.12e-02  4.61e-02  3.36e-02  2.38e-02  1.66e-02  1.15e-02  8.09e-03  5.93e-03  4.58e-03  3.73e-03  3.18e-03  2.83e-03  2.60e-03  2.46e-03  2.33e-03  2.25e-03  2.20e-03  2.16e-03  2.13e-03  2.11e-03
+CODED
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          2.83e-05  1.12e-01  8.71e-02  5.84e-02  2.78e-02  9.72e-03  3.36e-03  1.14e-03  4.98e-04  2.82e-04  1.64e-04  1.07e-04  7.07e-05  5.88e-05  5.10e-05  4.13e-05  3.91e-05  3.72e-05  3.65e-05  3.35e-05  3.13e-05  2.94e-05
+DFT-s         4.09e-05  5.50e-02  1.90e-02  4.99e-03  1.52e-03  6.29e-04  2.91e-04  1.86e-04  1.25e-04  1.05e-04  8.67e-05  6.62e-05  5.84e-05  5.28e-05  4.58e-05  4.09e-05  4.20e-05  4.32e-05  4.46e-05  4.17e-05  4.17e-05  4.39e-05
+FDSS b=0.3    7.55e-05  6.53e-02  3.03e-02  8.96e-03  2.72e-03  1.08e-03  6.04e-04  3.85e-04  2.79e-04  2.30e-04  1.53e-04  1.40e-04  1.22e-04  1.09e-04  1.09e-04  1.00e-04  9.30e-05  8.71e-05  8.59e-05  8.37e-05  8.33e-05  8.04e-05
+min info-bit errors per point (coded, all cases): [76 147805 51050 13405 4091 1692 781 499 335 283 233 178 157 142 123 110 105 100 98 90 84 79]
+CODED FRAME ERROR RATE
+case               NaN         0       0.5         1       1.5         2       2.5         3       3.5         4       4.5         5       5.5         6       6.5         7       7.5         8       8.5         9       9.5        10
+OTFS          1.00e-03  1.00e+00  9.99e-01  9.49e-01  6.40e-01  2.72e-01  1.02e-01  3.62e-02  1.55e-02  8.25e-03  5.25e-03  3.50e-03  2.00e-03  1.75e-03  1.50e-03  1.00e-03  1.00e-03  1.00e-03  1.00e-03  1.00e-03  1.00e-03  1.00e-03
+DFT-s         1.25e-03  9.47e-01  4.80e-01  1.49e-01  4.52e-02  1.77e-02  8.75e-03  4.25e-03  2.75e-03  2.50e-03  2.00e-03  1.75e-03  1.50e-03  1.50e-03  1.25e-03  1.25e-03  1.25e-03  1.25e-03  1.25e-03  1.25e-03  1.25e-03  1.25e-03
+FDSS b=0.3    2.25e-03  9.91e-01  7.13e-01  2.64e-01  8.25e-02  2.85e-02  1.58e-02  9.75e-03  7.25e-03  5.50e-03  3.75e-03  3.50e-03  3.50e-03  3.00e-03  3.00e-03  2.75e-03  2.50e-03  2.50e-03  2.50e-03  2.50e-03  2.50e-03  2.50e-03
+
+=== run_paper4_r34_ibo_extra finished in 4282 s ===

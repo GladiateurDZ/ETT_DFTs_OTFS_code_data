@@ -1,0 +1,120 @@
+
+== r=3/4 s1_noPA: OTFS 20.98 [20.74, 21.25] | DFT-s 20.49 [20.25, 20.72] | FDSS b=0.3 21.18 [20.95, 21.39]
+   OTFS - DFT-s: 0.49 [0.40, 0.62]
+   FDSS b=0.3 - DFT-s: 0.69 [0.61, 0.77]
+
+== r=3/4 s4_noPA: OTFS 20.00 [19.72, 20.33] | DFT-s 20.07 [19.79, 20.35] | FDSS b=0.3 21.05 [20.75, 21.38]
+   OTFS - DFT-s: -0.07 [-0.18, 0.05]
+   FDSS b=0.3 - DFT-s: 0.98 [0.82, 1.14]
+
+== r=3/4 s1_p2_ibo3: OTFS 25.94 [25.68, 26.21] | DFT-s 22.71 [22.45, 22.96] | FDSS b=0.3 23.59 [23.32, 23.82]
+   OTFS - DFT-s: 3.23 [3.09, 3.38]
+   FDSS b=0.3 - DFT-s: 0.87 [0.78, 0.95]
+
+== r=3/4 s4_p2_ibo3: OTFS 24.25 [23.98, 24.57] | DFT-s 22.14 [21.85, 22.46] | FDSS b=0.3 22.95 [22.63, 23.32]
+   OTFS - DFT-s: 2.11 [1.90, 2.32]
+   FDSS b=0.3 - DFT-s: 0.81 [0.65, 0.97]
+
+== r=3/4 s1_p10_ibo3: OTFS 23.64 [23.39, 23.91] | Q=4 23.12 [22.90, 23.36] | DFT-s 21.09 [20.84, 21.31]
+   OTFS - DFT-s: 2.56 [2.43, 2.70]
+   Q=4 - DFT-s: 2.04 [1.92, 2.16]
+
+== r=3/4 s1_p10_ibo1: OTFS nan [nan, nan] | Q=4 nan [nan, nan] | DFT-s 24.15 [23.92, 24.40]
+   OTFS - DFT-s: nan [nan, nan]
+   Q=4 - DFT-s: nan [nan, nan]
+
+== r=3/4 IBO step 1 Es/N0 21: OTFS nan [8.56, 9.85] | DFT-s 5.97 [5.16, 7.48] | FDSS b=0.3 nan [7.90, 9.87]
+   OTFS - DFT-s: nan [3.58, 4.68]
+   FDSS b=0.3 - DFT-s: nan [3.08, 4.72]
+
+== r=3/4 IBO step 1 Es/N0 22: OTFS 6.79 [6.13, 7.64] | DFT-s 3.80 [3.51, 4.17] | FDSS b=0.3 5.17 [4.54, 6.05]
+   OTFS - DFT-s: 2.99 [2.56, 3.58]
+   FDSS b=0.3 - DFT-s: 1.37 [1.00, 2.01]
+
+== r=3/4 IBO step 1 Es/N0 23: OTFS 5.09 [4.78, 5.44] | DFT-s 2.82 [2.64, 3.02] | FDSS b=0.3 3.57 [3.32, 3.88]
+   OTFS - DFT-s: 2.27 [2.08, 2.48]
+   FDSS b=0.3 - DFT-s: 0.75 [0.64, 0.90]
+
+== r=3/4 IBO step 1 Es/N0 24: OTFS 4.15 [3.95, 4.37] | DFT-s 2.23 [2.11, 2.35] | FDSS b=0.3 2.79 [2.63, 2.95]
+   OTFS - DFT-s: 1.93 [1.81, 2.06]
+   FDSS b=0.3 - DFT-s: 0.56 [0.50, 0.63]
+
+== r=3/4 IBO step 4 Es/N0 22: OTFS 4.28 [4.00, 4.57] | DFT-s 2.92 [2.61, 3.23] | FDSS b=0.3 3.77 [3.32, 4.50]
+   OTFS - DFT-s: 1.36 [1.20, 1.51]
+   FDSS b=0.3 - DFT-s: 0.85 [0.60, 1.35]
+
+== r=3/4 IBO step 4 Es/N0 23: OTFS 3.55 [3.40, 3.73] | DFT-s 2.21 [2.02, 2.39] | FDSS b=0.3 2.72 [2.46, 3.01]
+   OTFS - DFT-s: 1.34 [1.23, 1.45]
+   FDSS b=0.3 - DFT-s: 0.51 [0.37, 0.67]
+
+== r=3/4 IBO step 4 Es/N0 24: OTFS 3.08 [2.96, 3.21] | DFT-s 1.74 [1.61, 1.86] | FDSS b=0.3 2.07 [1.92, 2.26]
+   OTFS - DFT-s: 1.34 [1.26, 1.43]
+   FDSS b=0.3 - DFT-s: 0.33 [0.26, 0.42]
+
+Component self-test, 20-Dec-2026 11:24:23
+T1 16-QAM AWGN Es/N0 =  6.0 dB: simulated BER 1.4148e-01, theory 1.4144e-01, ratio 1.000
+T1 16-QAM AWGN Es/N0 = 10.0 dB: simulated BER 5.9271e-02, theory 5.8993e-02, ratio 1.005
+T1 16-QAM AWGN Es/N0 = 14.0 dB: simulated BER 9.3262e-03, theory 9.3756e-03, ratio 0.995
+T1 16-QAM AWGN Es/N0 = 18.0 dB: simulated BER 1.3250e-04, theory 1.4318e-04, ratio 0.925
+T2 Rapp p= 2: constant envelope at IBO 0 dB -> |y|/A = 0.840896 (expected 0.840896); Gaussian input at IBO 3 dB -> max|y|/A = 0.9932 (must be < 1)
+T2 Rapp p=10: constant envelope at IBO 0 dB -> |y|/A = 0.965936 (expected 0.965936); Gaussian input at IBO 3 dB -> max|y|/A = 1.0000 (must be < 1)
+T3 Doppler of 180000 paths vs arcsine (Jakes) law: KS distance 0.0030 (5% critical value 0.0032)
+T3 mean path powers / EVA profile: max relative error 0.013; total mean power 0.9976 (expected 1); taps l = [0 0 0 1 1 1 2 3 5]
+T4 LMMSE flat channel, no = 0.1: post-detection SINR 10.000000 (expected 10.000000)
+T5 LDPC r = 0.5 (n = 3584, k = 1792): 20/20 codewords satisfy H*c = 0; noiseless decoding errors: 0
+T6 OTFS   no PA   : NMSE symbol-rate vs physical channel order -50.8 dB (50 frames)
+T6 OTFS   IBO 3 dB: NMSE symbol-rate vs physical channel order -43.4 dB (50 frames)
+T6 DFT-s  no PA   : NMSE symbol-rate vs physical channel order -47.9 dB (50 frames)
+T6 DFT-s  IBO 3 dB: NMSE symbol-rate vs physical channel order -46.2 dB (50 frames)
+
+
+Component self-test, 20-Dec-2026 11:24:27
+T1 16-QAM AWGN Es/N0 =  6.0 dB: simulated BER 1.4148e-01, theory 1.4144e-01, ratio 1.000
+T1 16-QAM AWGN Es/N0 = 10.0 dB: simulated BER 5.9271e-02, theory 5.8993e-02, ratio 1.005
+T1 16-QAM AWGN Es/N0 = 14.0 dB: simulated BER 9.3262e-03, theory 9.3756e-03, ratio 0.995
+T1 16-QAM AWGN Es/N0 = 18.0 dB: simulated BER 1.3250e-04, theory 1.4318e-04, ratio 0.925
+T2 Rapp p= 2: constant envelope at IBO 0 dB -> |y|/A = 0.840896 (expected 0.840896); Gaussian input at IBO 3 dB -> max|y|/A = 0.9932 (must be < 1)
+T2 Rapp p=10: constant envelope at IBO 0 dB -> |y|/A = 0.965936 (expected 0.965936); Gaussian input at IBO 3 dB -> max|y|/A = 1.0000 (must be < 1)
+T3 Doppler of 180000 paths vs arcsine (Jakes) law: KS distance 0.0030 (5% critical value 0.0032)
+T3 mean path powers / EVA profile: max relative error 0.013; total mean power 0.9976 (expected 1); taps l = [0 0 0 1 1 1 2 3 5]
+T4 LMMSE flat channel, no = 0.1: post-detection SINR 10.000000 (expected 10.000000)
+T5 LDPC r = 0.75 (n = 3584, k = 2688): 20/20 codewords satisfy H*c = 0; noiseless decoding errors: 0
+T6 OTFS   no PA   : NMSE symbol-rate vs physical channel order -50.8 dB (50 frames)
+T6 OTFS   IBO 3 dB: NMSE symbol-rate vs physical channel order -43.4 dB (50 frames)
+T6 DFT-s  no PA   : NMSE symbol-rate vs physical channel order -47.9 dB (50 frames)
+T6 DFT-s  IBO 3 dB: NMSE symbol-rate vs physical channel order -46.2 dB (50 frames)
+
+
+== check s1_p2_ibo3_phys_SNR: OTFS 20.52 [20.16, 20.89] | DFT-s 18.47 [18.15, 18.87] | FDSS b=0.3 19.15 [18.77, 19.62]
+   OTFS - DFT-s: 2.05 [1.84, 2.23]
+   FDSS b=0.3 - DFT-s: 0.68 [0.57, 0.83]
+
+== published P4v4_EVA_step1_a0.22_p2_20261214_150956_s1_p2_ibo3_SNR.mat: OTFS 20.52 [20.16, 20.89] | DFT-s 18.47 [18.15, 18.87] | FDSS b=0.3 19.15 [18.77, 19.61]
+   OTFS - DFT-s: 2.06 [1.84, 2.23]
+   FDSS b=0.3 - DFT-s: 0.69 [0.57, 0.83]
+
+== check s1_p2_ibo3_fine_SNR: OTFS 20.52 [20.17, 20.88] | DFT-s 18.47 [18.16, 18.87] | FDSS b=0.3 19.16 [18.79, 19.62]
+   OTFS - DFT-s: 2.05 [1.84, 2.22]
+   FDSS b=0.3 - DFT-s: 0.69 [0.56, 0.85]
+
+== published P4v4_EVA_step1_a0.22_p2_20261214_150956_s1_p2_ibo3_SNR.mat: OTFS 20.52 [20.16, 20.89] | DFT-s 18.47 [18.15, 18.87] | FDSS b=0.3 19.15 [18.77, 19.61]
+   OTFS - DFT-s: 2.06 [1.84, 2.23]
+   FDSS b=0.3 - DFT-s: 0.69 [0.57, 0.83]
+
+== check s1_p2_snr18_fine_IBO: OTFS 6.20 [5.61, 6.86] | DFT-s 3.29 [2.91, 3.76] | FDSS b=0.3 4.57 [3.92, 5.49]
+   OTFS - DFT-s: 2.91 [2.59, 3.31]
+   FDSS b=0.3 - DFT-s: 1.28 [0.95, 1.75]
+
+== published P4v4_EVA_step1_a0.22_p2_20261214_163515_s1_p2_snr18_IBO.mat: OTFS 6.25 [5.61, 7.22] | DFT-s 3.31 [2.91, 3.77] | FDSS b=0.15 3.49 [3.10, 4.02] | FDSS b=0.3 4.56 [3.93, 5.49] | FDSS b=0.45 nan [6.78, 9.89]
+   OTFS - DFT-s: 2.95 [2.59, 3.47]
+   FDSS b=0.15 - DFT-s: 0.18 [0.09, 0.33]
+   FDSS b=0.3 - DFT-s: 1.25 [0.95, 1.74]
+   FDSS b=0.45 - DFT-s: nan [3.83, 6.67]
+
+== ACLR step 1: max |aggregate - published| = 1.4210854715202004e-14
+   mask -35 dB: OTFS 7.33 [7.32, 7.34] | DFT-s 5.52 [5.51, 5.52] | FDSS b=0.15 5.10 [5.09, 5.11] | FDSS b=0.3 4.58 [4.57, 4.58] | FDSS b=0.45 3.92 [3.90, 3.93]
+   mask -40 dB: OTFS nan [nan, nan] | DFT-s 7.16 [7.15, 7.17] | FDSS b=0.15 6.79 [6.78, 6.80] | FDSS b=0.3 6.33 [6.32, 6.34] | FDSS b=0.45 5.77 [5.76, 5.78]
+
+== ACLR step 4: max |aggregate - published| = 1.4210854715202004e-14
+   mask -35 dB: OTFS 6.94 [6.92, 6.96] | DFT-s 5.50 [5.49, 5.52] | FDSS b=0.15 5.09 [5.07, 5.11] | FDSS b=0.3 4.56 [4.54, 4.58] | FDSS b=0.45 3.90 [3.88, 3.92]
+   mask -40 dB: OTFS 8.68 [8.65, 8.70] | DFT-s 7.15 [7.13, 7.17] | FDSS b=0.15 6.78 [6.76, 6.80] | FDSS b=0.3 6.32 [6.30, 6.34] | FDSS b=0.45 5.76 [5.73, 5.78]

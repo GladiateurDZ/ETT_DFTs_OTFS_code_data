@@ -1,0 +1,27 @@
+
+BER vs Es/N0 (per data symbol), IBO = NaN dB (NaN = no PA), EVA 500 km/h, step 1 (K=16 bins), Rapp p=2, RC 0.22, LDPC r=0.5 n=3584, LMMSE, RXBW 0.61, 8 frames
+UNCODED
+case                14        20
+OTFS          6.34e-02  6.42e-03
+Q=4           6.04e-02  6.52e-03
+DFT-s         5.71e-02  1.02e-02
+FDSS b=0.15   6.02e-02  1.16e-02
+FDSS b=0.3    6.79e-02  1.45e-02
+FDSS b=0.45   7.89e-02  2.09e-02
+CODED
+case                14        20
+OTFS          0.00e+00  0.00e+00
+Q=4           0.00e+00  0.00e+00
+DFT-s         0.00e+00  0.00e+00
+FDSS b=0.15   0.00e+00  0.00e+00
+FDSS b=0.3    0.00e+00  0.00e+00
+FDSS b=0.45   2.86e-03  0.00e+00
+min info-bit errors per point (coded, all cases): [0 0]
+CODED FRAME ERROR RATE
+case                14        20
+OTFS          0.00e+00  0.00e+00
+Q=4           0.00e+00  0.00e+00
+DFT-s         0.00e+00  0.00e+00
+FDSS b=0.15   0.00e+00  0.00e+00
+FDSS b=0.3    0.00e+00  0.00e+00
+FDSS b=0.45   1.25e-01  0.00e+00

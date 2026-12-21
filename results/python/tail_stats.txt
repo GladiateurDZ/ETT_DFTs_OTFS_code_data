@@ -1,0 +1,17 @@
+Tail statistics of OTFS delay-time samples (16-QAM, unitary N-point DFT along Doppler, 56 data rows, 20000 frames, seed 11)
+N= 4: excess kurtosis -0.1685 (theory -0.1700), |E s^2|/E|s|^2 = 0.0005, KS(real part) = 0.0868
+      power exceeded with prob 0.01: 6.13 dB (circular Gaussian 6.63 dB, diff -0.50 dB)
+      power exceeded with prob 0.001: 7.16 dB (circular Gaussian 8.39 dB, diff -1.23 dB)
+      power exceeded with prob 0.0001: 7.85 dB (circular Gaussian 9.64 dB, diff -1.79 dB)
+N= 8: excess kurtosis -0.0845 (theory -0.0850), |E s^2|/E|s|^2 = 0.0009, KS(real part) = 0.0372
+      power exceeded with prob 0.01: 6.32 dB (circular Gaussian 6.63 dB, diff -0.31 dB)
+      power exceeded with prob 0.001: 7.94 dB (circular Gaussian 8.39 dB, diff -0.45 dB)
+      power exceeded with prob 0.0001: 8.86 dB (circular Gaussian 9.64 dB, diff -0.79 dB)
+N=16: excess kurtosis -0.0426 (theory -0.0425), |E s^2|/E|s|^2 = 0.0004, KS(real part) = 0.0130
+      power exceeded with prob 0.01: 6.51 dB (circular Gaussian 6.63 dB, diff -0.12 dB)
+      power exceeded with prob 0.001: 8.15 dB (circular Gaussian 8.39 dB, diff -0.24 dB)
+      power exceeded with prob 0.0001: 9.29 dB (circular Gaussian 9.64 dB, diff -0.35 dB)
+N=32: excess kurtosis -0.0216 (theory -0.0213), |E s^2|/E|s|^2 = 0.0001, KS(real part) = 0.0045
+      power exceeded with prob 0.01: 6.57 dB (circular Gaussian 6.63 dB, diff -0.06 dB)
+      power exceeded with prob 0.001: 8.27 dB (circular Gaussian 8.39 dB, diff -0.12 dB)
+      power exceeded with prob 0.0001: 9.48 dB (circular Gaussian 9.64 dB, diff -0.17 dB)

@@ -1,4 +1,4 @@
-# Coded DFT-spread OTFS behind a nonlinear PA — code and results (version 1.2)
+# Coded DFT-spread OTFS behind a nonlinear PA — code and results (version 1.3)
 
 Simulation code, raw results and analysis scripts for the paper
 
@@ -7,6 +7,31 @@ Simulation code, raw results and analysis scripts for the paper
 > *International Journal of Communication Systems* (Wiley), 2026.
 
 Laboratory of Electronics and New Technologies (LENT), Larbi Ben M'hidi University, Oum El Bouaghi, Algeria.
+
+## What changed in version 1.3
+
+New runs for the revised manuscript (20 Dec 2026). Nothing from versions 1.0–1.2 was changed or removed.
+
+- **Rate-3/4 code.** `matlab/Paper4_DFTs_OTFS_v6.m` is `Paper4_DFTs_OTFS_v4.m` plus the option `code_rate` (default 0.5;
+  with 0.5 it reproduces v4 exactly). `matlab/run_paper4_r34_main.m` runs the main sweeps with `code_rate = 0.75`
+  (k = 2688, n = 3584 full occupancy; k = 672, n = 896 for 4 of 16 columns); `matlab/run_paper4_r34_ibo_extra.m` adds
+  the IBO sweeps at Es/N0 = 22, 23, 24 dB (full) and 23, 24 dB (interleaved). The IBO sweep of the main script at
+  21 dB (full) is kept: at that Es/N0 OTFS does not reach the BER target at any IBO. `matlab/run_paper4_r34_pilot.m`
+  is a 300-frame pilot used only to choose the grids (log included, results not used in the paper).
+  Results: `results/matlab_r34/`.
+- **Checks.** `matlab/Paper4_DFTs_OTFS_v7.m` is v6 plus (i) `chan_order = 'physical'`, which applies the channel to the
+  oversampled PA output before the receive filter, (ii) per-frame band powers in the ACLR runs, and (iii) a
+  `'selftest'` mode with component tests (16-QAM over AWGN, Rapp saturation, Jakes Doppler and EVA profile, LMMSE on
+  a flat channel, LDPC parity checks, NMSE between the two channel orders). All defaults reproduce v6.
+  `matlab/run_paper4_checks.m` runs the self-tests, the per-frame ACLR runs, a coded run with the physical channel
+  order and 0.25-dB grids. Results: `results/matlab_checks/`.
+- **Analysis.** `python/analyse_r34_checks.py` computes every number of the new runs (required Es/N0 and IBO with
+  paired bootstrap CIs, comparisons with the published rate-1/2 files, ACLR aggregate and CIs of the mask-limited
+  IBO); its output is `results/analysis_r34/analyse_r34_checks_output.txt`.
+- **Pulse optimisation with 20 starts** (`python/design20.py`, output `python/design20_a0.22.json`,
+  `results/python/design20_a022.txt`) and the PAPR of the new −30 dB design (`python/pareto20_m30_check.py`,
+  `results/python/pareto20_m30_papr.json`).
+- **Tail statistics of the Gaussian model for 16-QAM** (`python/tail_stats.py`, `results/python/tail_stats.txt`).
 
 ## What changed in version 1.2
 
@@ -36,6 +61,9 @@ Laboratory of Electronics and New Technologies (LENT), Larbi Ben M'hidi Universi
 | `results/matlab_rx061/` | Raw MATLAB results of the paper (`.mat`, with per-frame error counts), their text summaries and the run logs (receive filter 0.61/T). |
 | `results/analysis_rx061/` | Outputs of `analyse_v4.py`, `analyse_v5.py` and `analyse_v120.py` on `results/matlab_rx061/`. |
 | `results/python/` | Outputs of the Python scripts (`.txt` / `.json`), including the `*_rx061*` outputs. |
+| `results/matlab_r34/` | Rate-3/4 results (`.mat` with per-frame error counts, summaries, logs). |
+| `results/matlab_checks/` | Self-tests, per-frame ACLR, physical channel order and 0.25-dB grid runs, with log. |
+| `results/analysis_r34/` | Output of `python/analyse_r34_checks.py`. |
 | `figures/` | Figures 1–4 of the paper. |
 | `results/matlab/`, `results/analysis/`, `figures_rxbw1.0/` | The same studies with the wider receive filter \|f\| < 1/T (versions 1.0/1.1), for comparison only. |
 
@@ -54,7 +82,7 @@ ZP-OTFS, M = 64 delay bins, N = 16 Doppler bins, 8 zero-pad rows, 16-QAM, Δf = 
 (9 paths) with fractional Jakes Doppler at 500 km/h (120 km/h for the second-speed check), RC pulse α = 0.22,
 four-times oversampling, Rapp PA (p = 2 or 10) on the oversampled signal, receive filter |f| < (1+α)/(2T),
 per-slot LMMSE detection, rate-1/2 LDPC code spanning the frame (k = 1792, n = 3584 for full occupancy; k = 448,
-n = 896 for 4 of 16 Doppler columns), 30 decoding iterations.
+n = 896 for 4 of 16 Doppler columns) and, from version 1.3, a rate-3/4 code of the same family, 30 decoding iterations.
 
 ## Where each result comes from
 
@@ -76,6 +104,10 @@ n = 896 for 4 of 16 Doppler columns), 30 decoding iterations.
 | Coded results at 500 km/h (Q family, soft PA, FDSS strength, appendix error tables), Figures 1–3 | `matlab/run_paper4_rx061.m` Part A (simulator `Paper4_DFTs_OTFS_v4.m`), then `python/analyse_v4.py` | `results/matlab_rx061/P4v4_*`, `results/analysis_rx061/v4_analysis.*` |
 | Total degradation (full, interleaved, block), Figure 4 | `matlab/run_paper4_rx061.m` Part B (simulator `Paper4_DFTs_OTFS_v5.m`), then `python/analyse_v5.py` | `results/matlab_rx061/P4v5_*_td_*`, `*_blk_*`, `results/analysis_rx061/v5_analysis.*` |
 | Second speed, 120 km/h | `matlab/run_paper4_rx061.m` Part C (simulator `Paper4_DFTs_OTFS_v5.m` with `speed_kmh` = 120), then `python/analyse_v120.py` | `results/matlab_rx061/P4v5_*_v120_*`, `results/analysis_rx061/v120_analysis.*` |
+| Rate-3/4 results (Sec. 6.4) | `matlab/run_paper4_r34_main.m`, `matlab/run_paper4_r34_ibo_extra.m` (simulator `Paper4_DFTs_OTFS_v6.m`), then `python/analyse_r34_checks.py` | `results/matlab_r34/`, `results/analysis_r34/` |
+| Component tests, physical channel order, 0.25-dB grids, ACLR CIs (Sec. 3, Appendix A) | `matlab/run_paper4_checks.m` (simulator `Paper4_DFTs_OTFS_v7.m`), then `python/analyse_r34_checks.py` | `results/matlab_checks/`, `results/analysis_r34/` |
+| Optimised family with 20 starts and the −30 dB design (Sec. 5.2, Appendix B) | `python/design20.py`, `python/pareto20_m30_check.py` | `results/python/design20_a022.txt`, `pareto20_m30_papr.json` |
+| Tail statistics of the Gaussian model (Sec. 4.2) | `python/tail_stats.py` | `results/python/tail_stats.txt` |
 
 ## How to reproduce
 
@@ -99,6 +131,11 @@ n = 896 for 4 of 16 Doppler columns), 30 decoding iterations.
    On some Python installations the environment variable `PYTHONSAFEPATH` must be unset, because the scripts
    import modules from their own folder.
 4. PAPR and pulse studies: run the scripts in the table above from `python/`.
+5. Version 1.3 runs: in MATLAB, `cd matlab` and run `run_paper4_r34_main` (about 1.7 h on a 4-core PC),
+   `run_paper4_r34_ibo_extra` (about 1.2 h) and `run_paper4_checks` (about 40 min). They write to
+   `matlab/Paper4_results_r34/` and `matlab/Paper4_results_checks/`. Then, from `python/`, run
+   `python analyse_r34_checks.py ../results/matlab_r34 ../results/matlab_checks ../results/matlab_rx061`
+   (or the new MATLAB output folders in place of the first two).
 
 ## Licence and citation
 

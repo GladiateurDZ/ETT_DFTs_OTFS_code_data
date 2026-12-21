@@ -1,0 +1,15 @@
+Component self-test, 20-Dec-2026 11:24:23
+T1 16-QAM AWGN Es/N0 =  6.0 dB: simulated BER 1.4148e-01, theory 1.4144e-01, ratio 1.000
+T1 16-QAM AWGN Es/N0 = 10.0 dB: simulated BER 5.9271e-02, theory 5.8993e-02, ratio 1.005
+T1 16-QAM AWGN Es/N0 = 14.0 dB: simulated BER 9.3262e-03, theory 9.3756e-03, ratio 0.995
+T1 16-QAM AWGN Es/N0 = 18.0 dB: simulated BER 1.3250e-04, theory 1.4318e-04, ratio 0.925
+T2 Rapp p= 2: constant envelope at IBO 0 dB -> |y|/A = 0.840896 (expected 0.840896); Gaussian input at IBO 3 dB -> max|y|/A = 0.9932 (must be < 1)
+T2 Rapp p=10: constant envelope at IBO 0 dB -> |y|/A = 0.965936 (expected 0.965936); Gaussian input at IBO 3 dB -> max|y|/A = 1.0000 (must be < 1)
+T3 Doppler of 180000 paths vs arcsine (Jakes) law: KS distance 0.0030 (5% critical value 0.0032)
+T3 mean path powers / EVA profile: max relative error 0.013; total mean power 0.9976 (expected 1); taps l = [0 0 0 1 1 1 2 3 5]
+T4 LMMSE flat channel, no = 0.1: post-detection SINR 10.000000 (expected 10.000000)
+T5 LDPC r = 0.5 (n = 3584, k = 1792): 20/20 codewords satisfy H*c = 0; noiseless decoding errors: 0
+T6 OTFS   no PA   : NMSE symbol-rate vs physical channel order -50.8 dB (50 frames)
+T6 OTFS   IBO 3 dB: NMSE symbol-rate vs physical channel order -43.4 dB (50 frames)
+T6 DFT-s  no PA   : NMSE symbol-rate vs physical channel order -47.9 dB (50 frames)
+T6 DFT-s  IBO 3 dB: NMSE symbol-rate vs physical channel order -46.2 dB (50 frames)
